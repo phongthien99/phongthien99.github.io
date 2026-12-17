@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Mvp on phongthien</title><link>https://phongthien99.github.io/tags/mvp/</link><description>Recent content in Mvp on phongthien</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://phongthien99.github.io/tags/mvp/index.xml" rel="self" type="application/rss+xml"/><item><title>User Story Mapping: From Discovery to Value Delivery</title><link>https://phongthien99.github.io/posts/user-story-mapping-from-discovery-to-value-delivery/</link><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate><guid>https://phongthien99.github.io/posts/user-story-mapping-from-discovery-to-value-delivery/</guid><description>&lt;h1 id="user-story-mapping-from-discovery-to-value-delivery"&gt;User Story Mapping: From Discovery to Value Delivery
+&lt;/h1&gt;&lt;p&gt;User Story Mapping là kỹ thuật sắp xếp user story theo hành trình người dùng. Bản đồ giúp Product Owner và nhóm phát triển thấy các chức năng cần phối hợp để người dùng hoàn thành công việc. Nhóm dựa vào đó để quyết định phạm vi của từng phiên bản.&lt;/p&gt;
+&lt;p&gt;Bài viết dùng ví dụ ứng dụng mua sắm trực tuyến dành cho người bận rộn. Nhóm đặt mục tiêu tăng tỷ lệ hoàn tất đơn hàng và dùng bản đồ để xác định phiên bản đầu tiên cần những gì để khách có thể mua hàng.&lt;/p&gt;
+&lt;h2 id="giới-hạn-của-product-backlog-dạng-danh-sách"&gt;Giới hạn của Product Backlog dạng danh sách
+&lt;/h2&gt;&lt;p&gt;Product Backlog cho nhóm biết thứ tự thực hiện các hạng mục. Khi các epic, feature và user story chỉ xuất hiện trong một danh sách, nhóm khó nhận ra bước còn thiếu trong hành trình hoặc những hạng mục phải kết hợp để tạo giá trị.&lt;/p&gt;
+&lt;p&gt;Ví dụ, nhóm có thể hoàn thành tìm kiếm, lọc và gợi ý sản phẩm trong khi khách hàng vẫn chưa đặt được đơn vì thiếu bước thanh toán. Tiến độ của từng hạng mục chỉ cho biết nhóm đã làm xong việc gì. Để quyết định phạm vi phát hành, nhóm còn cần biết khách hàng có thể hoàn thành công việc nào.&lt;/p&gt;
+&lt;p&gt;Khi thiếu góc nhìn toàn hành trình, nhóm dễ đưa quá nhiều chức năng vào sản phẩm khả dụng tối thiểu (minimum viable product, MVP) hoặc chia phiên bản theo mô-đun. Cả hai cách đều khiến nhóm mất thêm thời gian trước khi có thể kiểm chứng giá trị với người dùng.&lt;/p&gt;
+&lt;h2 id="khám-phá-người-dùng-và-mục-tiêu"&gt;Khám phá người dùng và mục tiêu
+&lt;/h2&gt;&lt;p&gt;Nhóm có thể bắt đầu User Story Map khi đã xác định được người dùng, nhu cầu và mục tiêu sản phẩm. Các kỹ thuật khám phá cung cấp những góc nhìn khác nhau về ba yếu tố này. Nhóm cập nhật bản đồ khi có thêm bằng chứng hoặc phản hồi.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Đầu vào&lt;/th&gt;
+&lt;th&gt;Câu hỏi cần trả lời&lt;/th&gt;
+&lt;th&gt;Dùng trong User Story Map&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Product Vision&lt;/td&gt;
+&lt;td&gt;Sản phẩm hướng tới giá trị nào?&lt;/td&gt;
+&lt;td&gt;Định hướng cho bản đồ&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Product Goal&lt;/td&gt;
+&lt;td&gt;Sản phẩm cần đạt mục tiêu gì?&lt;/td&gt;
+&lt;td&gt;Xác định phạm vi&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Persona&lt;/td&gt;
+&lt;td&gt;Sản phẩm phục vụ ai?&lt;/td&gt;
+&lt;td&gt;Xác định nhóm người dùng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Empathy Map&lt;/td&gt;
+&lt;td&gt;Người dùng nói, nghĩ, làm và cảm thấy gì?&lt;/td&gt;
+&lt;td&gt;Tìm nhu cầu và khó khăn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Jobs to Be Done (JTBD)&lt;/td&gt;
+&lt;td&gt;Người dùng muốn hoàn thành việc gì?&lt;/td&gt;
+&lt;td&gt;Đánh giá giá trị của từng lát cắt phát hành&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Customer Journey Map&lt;/td&gt;
+&lt;td&gt;Người dùng trải qua những bước và khó khăn nào?&lt;/td&gt;
+&lt;td&gt;Xác định hoạt động và công việc chính&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Impact Map&lt;/td&gt;
+&lt;td&gt;Cần thay đổi hành vi nào?&lt;/td&gt;
+&lt;td&gt;Đánh giá user story theo mục tiêu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+A[&amp;#34;Product Vision&amp;lt;br/&amp;gt;Product Goal&amp;#34;] --&amp;gt; S[&amp;#34;User Story Map&amp;#34;]
+B[&amp;#34;Persona&amp;lt;br/&amp;gt;Empathy Map&amp;#34;] --&amp;gt; S
+C[&amp;#34;Jobs to Be Done&amp;#34;] --&amp;gt; S
+D[&amp;#34;Customer Journey Map&amp;#34;] --&amp;gt; S
+E[&amp;#34;Impact Map&amp;#34;] --&amp;gt; S
+S --&amp;gt; R[&amp;#34;Lát cắt phát hành&amp;#34;]
+R -.-&amp;gt;|Phản hồi| S
+&lt;/pre&gt;
+&lt;h3 id="product-vision-và-product-goal"&gt;Product Vision và Product Goal
+&lt;/h3&gt;&lt;p&gt;Product Vision mô tả định hướng dài hạn và giá trị mà sản phẩm muốn mang lại. Với ứng dụng mua sắm, định hướng là giúp người bận rộn mua hàng nhanh, thuận tiện và an toàn.&lt;/p&gt;
+&lt;p&gt;Product Goal cụ thể hóa định hướng thành một mục tiêu để nhóm theo đuổi. Trong ví dụ này, mục tiêu là tăng tỷ lệ hoàn tất đơn hàng. Nhóm dùng mục tiêu đó để chọn những hoạt động cần đưa vào bản đồ.&lt;/p&gt;
+&lt;p&gt;Nhóm có thể dùng các kỹ thuật sau để làm rõ Product Vision.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Elevator pitch&lt;/strong&gt; tóm tắt khách hàng mục tiêu, nhu cầu, giải pháp, lợi ích và điểm khác biệt.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Product vision box&lt;/strong&gt; mô phỏng bao bì sản phẩm để xác định những lợi ích quan trọng nhất.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Product charter&lt;/strong&gt; giúp nhóm thống nhất mục tiêu, định hướng và tiêu chí thành công.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="persona-và-empathy-map"&gt;Persona và Empathy Map
+&lt;/h3&gt;&lt;p&gt;Persona là hình mẫu đại diện cho một nhóm người dùng dựa trên dữ liệu nghiên cứu. Bài viết dùng persona giả định để minh họa cách đưa bối cảnh, hành vi và nhu cầu của người dùng vào bản đồ.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Thuộc tính&lt;/th&gt;
+&lt;th&gt;Ví dụ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Tên và nghề nghiệp&lt;/td&gt;
+&lt;td&gt;Lan, 34 tuổi, nhân viên văn phòng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Bối cảnh&lt;/td&gt;
+&lt;td&gt;Bận rộn với công việc và gia đình&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Hành vi&lt;/td&gt;
+&lt;td&gt;Mua sắm bằng điện thoại vào buổi tối&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Mục tiêu&lt;/td&gt;
+&lt;td&gt;Hoàn thành việc mua hàng nhanh&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Khó khăn&lt;/td&gt;
+&lt;td&gt;Quy trình thanh toán phức tạp và phải nhập lại thông tin&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Empathy Map ghi lại những gì người dùng nói, nghĩ, làm và cảm thấy. Các ví dụ của Lan giúp nhóm xác định những giả thuyết cần kiểm chứng.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Khía cạnh&lt;/th&gt;
+&lt;th&gt;Ví dụ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Nói&lt;/td&gt;
+&lt;td&gt;Tôi có ít thời gian mua sắm.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Nghĩ&lt;/td&gt;
+&lt;td&gt;Liệu thanh toán có an toàn không?&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Làm&lt;/td&gt;
+&lt;td&gt;So sánh sản phẩm và đọc đánh giá.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Cảm thấy&lt;/td&gt;
+&lt;td&gt;Khó chịu khi phải nhập lại địa chỉ.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Nhóm có thể kiểm chứng các giả thuyết qua phỏng vấn, quan sát hoặc dữ liệu sử dụng. Nếu việc nhập lại địa chỉ thường làm người mua mất thời gian, nhóm có cơ sở để thêm user story “Lưu địa chỉ giao hàng”.&lt;/p&gt;
+&lt;h3 id="jobs-to-be-done"&gt;Jobs to Be Done
+&lt;/h3&gt;&lt;p&gt;Jobs to Be Done (JTBD) làm rõ công việc người dùng muốn hoàn thành trong một hoàn cảnh cụ thể. Trong ví dụ mua sắm, công việc của Lan là mua được những món cần thiết trong thời gian ngắn vào buổi tối để dành thêm thời gian cho gia đình.&lt;/p&gt;
+&lt;p&gt;Nhóm có thể dùng nhu cầu đó để đánh giá một lát cắt phát hành. Ví dụ, trước khi thêm nhiều bộ lọc, nhóm xem khách hàng có thể tìm được sản phẩm phù hợp và hoàn tất đơn hàng trong thời gian họ có hay chưa.&lt;/p&gt;
+&lt;h3 id="customer-journey-map"&gt;Customer Journey Map
+&lt;/h3&gt;&lt;p&gt;Customer Journey Map mô tả trải nghiệm qua từng giai đoạn, gồm hành động, điểm chạm, cảm xúc và khó khăn. Với ứng dụng mua sắm, nhóm có thể dùng các hành động chính làm khung cho User Story Map và dùng các khó khăn để khám phá user story.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Giai đoạn&lt;/th&gt;
+&lt;th&gt;Hành động&lt;/th&gt;
+&lt;th&gt;Điểm chạm&lt;/th&gt;
+&lt;th&gt;Cảm xúc&lt;/th&gt;
+&lt;th&gt;Khó khăn&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Tìm sản phẩm&lt;/td&gt;
+&lt;td&gt;Tìm kiếm&lt;/td&gt;
+&lt;td&gt;Trang tìm kiếm&lt;/td&gt;
+&lt;td&gt;Choáng ngợp&lt;/td&gt;
+&lt;td&gt;Quá nhiều kết quả&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Chọn sản phẩm&lt;/td&gt;
+&lt;td&gt;Xem và so sánh&lt;/td&gt;
+&lt;td&gt;Trang chi tiết sản phẩm&lt;/td&gt;
+&lt;td&gt;Phân vân&lt;/td&gt;
+&lt;td&gt;Thiếu thông tin&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Đặt hàng&lt;/td&gt;
+&lt;td&gt;Thêm vào giỏ, nhập địa chỉ&lt;/td&gt;
+&lt;td&gt;Giỏ hàng&lt;/td&gt;
+&lt;td&gt;Khó chịu&lt;/td&gt;
+&lt;td&gt;Phải nhập lại địa chỉ&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Thanh toán&lt;/td&gt;
+&lt;td&gt;Chọn phương thức, xác nhận&lt;/td&gt;
+&lt;td&gt;Trang thanh toán&lt;/td&gt;
+&lt;td&gt;Lo lắng&lt;/td&gt;
+&lt;td&gt;Nhiều bước và lo ngại về an toàn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Nhận hàng&lt;/td&gt;
+&lt;td&gt;Theo dõi đơn hàng&lt;/td&gt;
+&lt;td&gt;Trang đơn hàng và thông báo&lt;/td&gt;
+&lt;td&gt;Sốt ruột&lt;/td&gt;
+&lt;td&gt;Thiếu thông tin về thời gian giao&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="impact-mapping"&gt;Impact Mapping
+&lt;/h3&gt;&lt;p&gt;Impact Mapping là kỹ thuật do Gojko Adzic phát triển để liên kết mục tiêu kinh doanh với thay đổi hành vi. Nhóm dùng Impact Map để đánh giá một đề xuất theo tác động mà đề xuất đó có thể tạo ra.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tầng&lt;/th&gt;
+&lt;th&gt;Ví dụ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Mục tiêu (why)&lt;/td&gt;
+&lt;td&gt;Tăng tỷ lệ hoàn tất đơn hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Đối tượng (who)&lt;/td&gt;
+&lt;td&gt;Người mua hàng bận rộn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Tác động (how)&lt;/td&gt;
+&lt;td&gt;Hoàn tất thanh toán trong một lần hoặc chọn được sản phẩm nhanh hơn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Hạng mục (what)&lt;/td&gt;
+&lt;td&gt;Lưu địa chỉ giao hàng, thanh toán nhanh, lọc theo giá hoặc so sánh sản phẩm&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+G[&amp;#34;Mục tiêu&amp;lt;br/&amp;gt;Tăng tỷ lệ hoàn tất đơn hàng&amp;#34;] --&amp;gt; A[&amp;#34;Đối tượng&amp;lt;br/&amp;gt;Người mua hàng bận rộn&amp;#34;]
+A --&amp;gt; I1[&amp;#34;Tác động&amp;lt;br/&amp;gt;Hoàn tất thanh toán trong một lần&amp;#34;]
+A --&amp;gt; I2[&amp;#34;Tác động&amp;lt;br/&amp;gt;Chọn được sản phẩm nhanh hơn&amp;#34;]
+I1 --&amp;gt; D1[&amp;#34;Lưu địa chỉ giao hàng&amp;#34;]
+I1 --&amp;gt; D2[&amp;#34;Thanh toán nhanh&amp;#34;]
+I2 --&amp;gt; D3[&amp;#34;Lọc theo giá&amp;#34;]
+I2 --&amp;gt; D4[&amp;#34;So sánh sản phẩm&amp;#34;]
+&lt;/pre&gt;
+&lt;p&gt;Trong ví dụ này, “hoàn tất thanh toán trong một lần” là thay đổi hành vi cần quan sát. “Lưu địa chỉ giao hàng” là một hạng mục nhóm có thể thử để tạo ra thay đổi đó. Mối liên hệ này giúp nhóm hạn chế việc mở rộng phạm vi hoặc thêm chi tiết thiếu căn cứ.&lt;/p&gt;
+&lt;h2 id="cấu-trúc-và-cách-xây-dựng-user-story-map"&gt;Cấu trúc và cách xây dựng User Story Map
+&lt;/h2&gt;&lt;p&gt;Jeff Patton phổ biến User Story Mapping như một cách để nhóm cùng hiểu hành trình người dùng và những gì cần xây dựng. User Story Map sắp xếp hoạt động và công việc theo trình tự từ trái sang phải. Theo chiều dọc, bản đồ thể hiện các user story chi tiết, mức độ ưu tiên và phạm vi phát hành.&lt;/p&gt;
+&lt;h3 id="user-story-map-và-product-backlog"&gt;User Story Map và Product Backlog
+&lt;/h3&gt;&lt;p&gt;User Story Map cho thấy các user story liên quan với nhau thế nào trong hành trình. Product Backlog là danh sách có thứ tự mà nhóm liên tục bổ sung và điều chỉnh để quản lý công việc cải thiện sản phẩm.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tiêu chí&lt;/th&gt;
+&lt;th&gt;User Story Map&lt;/th&gt;
+&lt;th&gt;Product Backlog&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Cấu trúc&lt;/td&gt;
+&lt;td&gt;Bản đồ hai chiều&lt;/td&gt;
+&lt;td&gt;Danh sách có thứ tự&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Ngữ cảnh&lt;/td&gt;
+&lt;td&gt;Hành trình và mối quan hệ giữa các user story&lt;/td&gt;
+&lt;td&gt;Từng hạng mục công việc&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Lập kế hoạch phát hành&lt;/td&gt;
+&lt;td&gt;Gom các user story thành lát cắt có giá trị&lt;/td&gt;
+&lt;td&gt;Chọn và sắp xếp các hạng mục cần triển khai&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Làm rõ yêu cầu&lt;/td&gt;
+&lt;td&gt;Khám phá yêu cầu trong toàn bộ hành trình&lt;/td&gt;
+&lt;td&gt;Làm rõ từng hạng mục&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="user-story-map-customer-journey-map-và-impact-map"&gt;User Story Map, Customer Journey Map và Impact Map
+&lt;/h3&gt;&lt;p&gt;Ba loại bản đồ giúp nhóm trả lời các câu hỏi khác nhau về cùng một sản phẩm.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Bản đồ&lt;/th&gt;
+&lt;th&gt;Câu hỏi chính&lt;/th&gt;
+&lt;th&gt;Ví dụ với ứng dụng mua sắm&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Customer Journey Map&lt;/td&gt;
+&lt;td&gt;Người dùng trải nghiệm điều gì?&lt;/td&gt;
+&lt;td&gt;Lan thấy phiền khi phải nhập lại địa chỉ giao hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Impact Map&lt;/td&gt;
+&lt;td&gt;Cần tạo ra thay đổi hành vi nào?&lt;/td&gt;
+&lt;td&gt;Lan hoàn tất thanh toán trong một lần&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;User Story Map&lt;/td&gt;
+&lt;td&gt;Cần xây dựng gì để người dùng hoàn thành công việc?&lt;/td&gt;
+&lt;td&gt;Nhập địa chỉ ở phiên bản đầu tiên, lưu địa chỉ ở phiên bản tiếp theo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="hoạt-động-công-việc-và-user-story"&gt;Hoạt động, công việc và user story
+&lt;/h3&gt;&lt;p&gt;User Story Map thường có ba tầng. Hai tầng đầu tạo thành khung hành trình (&lt;em&gt;backbone&lt;/em&gt;). Tầng còn lại chứa các user story mà nhóm sắp xếp theo mức độ cần thiết và phạm vi phát hành.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tầng&lt;/th&gt;
+&lt;th&gt;Vai trò&lt;/th&gt;
+&lt;th&gt;Ví dụ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Hoạt động (activity)&lt;/td&gt;
+&lt;td&gt;Nhóm các công việc liên quan&lt;/td&gt;
+&lt;td&gt;Tìm sản phẩm&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Công việc (user task)&lt;/td&gt;
+&lt;td&gt;Mô tả việc cụ thể người dùng thực hiện&lt;/td&gt;
+&lt;td&gt;Tìm kiếm theo nhu cầu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;User story&lt;/td&gt;
+&lt;td&gt;Mô tả một nhu cầu hoặc khả năng cụ thể&lt;/td&gt;
+&lt;td&gt;Tìm theo tên sản phẩm&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;pre class="mermaid"&gt;
+flowchart TB
+A1[&amp;#34;Hoạt động&amp;lt;br/&amp;gt;Tìm sản phẩm&amp;#34;] --&amp;gt; T1[&amp;#34;Công việc&amp;lt;br/&amp;gt;Tìm kiếm theo nhu cầu&amp;#34;]
+A2[&amp;#34;Hoạt động&amp;lt;br/&amp;gt;Chọn sản phẩm&amp;#34;] --&amp;gt; T2[&amp;#34;Công việc&amp;lt;br/&amp;gt;Xem và so sánh&amp;#34;]
+T1 --&amp;gt; S1[&amp;#34;Tìm theo tên sản phẩm&amp;#34;]
+T1 --&amp;gt; S2[&amp;#34;Lọc theo giá&amp;#34;]
+T2 --&amp;gt; S3[&amp;#34;Xem chi tiết sản phẩm&amp;#34;]
+T2 --&amp;gt; S4[&amp;#34;So sánh sản phẩm&amp;#34;]
+&lt;/pre&gt;
+&lt;p&gt;Nhóm đọc khung hành trình từ trái sang phải theo trình tự người dùng thực hiện công việc (&lt;em&gt;narrative flow&lt;/em&gt;). Với ứng dụng mua sắm, trình tự là tìm sản phẩm, chọn sản phẩm, đặt hàng, thanh toán rồi nhận hàng. Các bước này mô tả hành động của người mua, nên nhóm có thể theo dõi hành trình xuyên qua nhiều mô-đun kỹ thuật.&lt;/p&gt;
+&lt;h3 id="sáu-bước-xây-dựng-và-sử-dụng-user-story-map"&gt;Sáu bước xây dựng và sử dụng User Story Map
+&lt;/h3&gt;&lt;p&gt;Jeff Patton mô tả sáu bước để nhóm xác định vấn đề, xây dựng bản đồ và lập kế hoạch. Nhóm cùng thực hiện các bước và có thể quay lại một bước khi hiểu thêm về sản phẩm.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Xác định vấn đề&lt;/strong&gt; (&lt;em&gt;frame the problem&lt;/em&gt;). Làm rõ người dùng, vấn đề và mục tiêu để giới hạn phạm vi khám phá.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lập bản đồ tổng thể&lt;/strong&gt; (&lt;em&gt;map the big picture&lt;/em&gt;). Sắp xếp các hoạt động và công việc chính thành khung hành trình.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Khám phá chi tiết&lt;/strong&gt; (&lt;em&gt;explore&lt;/em&gt;). Tìm thêm nhu cầu, biến thể và trường hợp ngoại lệ để viết user story.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Chia lát cắt phát hành&lt;/strong&gt; (&lt;em&gt;slice out a release strategy&lt;/em&gt;). Gom các user story thành những phiên bản có giá trị sử dụng.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lập kế hoạch kiểm chứng&lt;/strong&gt; (&lt;em&gt;slice out a learning strategy&lt;/em&gt;). Xác định giả thuyết cần kiểm chứng và cách thu thập bằng chứng.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lập kế hoạch triển khai&lt;/strong&gt; (&lt;em&gt;slice out a development strategy&lt;/em&gt;). Xác định thứ tự xây dựng dựa trên rủi ro và phụ thuộc.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+B1[&amp;#34;1. Xác định vấn đề&amp;#34;] --&amp;gt; B2[&amp;#34;2. Lập bản đồ tổng thể&amp;#34;]
+B2 --&amp;gt; B3[&amp;#34;3. Khám phá chi tiết&amp;#34;]
+B3 --&amp;gt; B4[&amp;#34;4. Chia lát cắt phát hành&amp;#34;]
+B4 --&amp;gt; B5[&amp;#34;5. Lập kế hoạch kiểm chứng&amp;#34;]
+B5 --&amp;gt; B6[&amp;#34;6. Lập kế hoạch triển khai&amp;#34;]
+B6 -.-&amp;gt;|Điều chỉnh khi có thông tin mới| B1
+&lt;/pre&gt;
+&lt;h3 id="ví-dụ-user-story-map-cho-ứng-dụng-mua-sắm"&gt;Ví dụ User Story Map cho ứng dụng mua sắm
+&lt;/h3&gt;&lt;p&gt;Hàng tiêu đề ghi các hoạt động. Hàng “Công việc” ghi việc người mua làm trong từng hoạt động. Hai hàng này tạo thành khung hành trình. Mỗi hàng “Phiên bản” là một lát cắt phát hành.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tầng&lt;/th&gt;
+&lt;th&gt;Tìm sản phẩm&lt;/th&gt;
+&lt;th&gt;Chọn sản phẩm&lt;/th&gt;
+&lt;th&gt;Đặt hàng&lt;/th&gt;
+&lt;th&gt;Thanh toán&lt;/th&gt;
+&lt;th&gt;Nhận hàng&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Công việc&lt;/td&gt;
+&lt;td&gt;Tìm kiếm theo nhu cầu&lt;/td&gt;
+&lt;td&gt;Xem và so sánh&lt;/td&gt;
+&lt;td&gt;Quản lý giỏ hàng và nhập thông tin giao hàng&lt;/td&gt;
+&lt;td&gt;Chọn phương thức và xác nhận&lt;/td&gt;
+&lt;td&gt;Theo dõi đơn hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Phiên bản 1&lt;/td&gt;
+&lt;td&gt;Tìm theo tên&lt;/td&gt;
+&lt;td&gt;Xem chi tiết&lt;/td&gt;
+&lt;td&gt;Thêm vào giỏ, nhập địa chỉ giao hàng&lt;/td&gt;
+&lt;td&gt;Trả tiền khi nhận hàng (COD)&lt;/td&gt;
+&lt;td&gt;Xem trạng thái đơn hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Phiên bản 2&lt;/td&gt;
+&lt;td&gt;Lọc theo giá&lt;/td&gt;
+&lt;td&gt;So sánh sản phẩm&lt;/td&gt;
+&lt;td&gt;Sửa số lượng và lưu địa chỉ giao hàng&lt;/td&gt;
+&lt;td&gt;Thanh toán bằng ví điện tử&lt;/td&gt;
+&lt;td&gt;Nhận thông báo giao hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Phiên bản 3&lt;/td&gt;
+&lt;td&gt;Nhận gợi ý bằng AI&lt;/td&gt;
+&lt;td&gt;Lưu sản phẩm yêu thích&lt;/td&gt;
+&lt;td&gt;Mua lại đơn cũ&lt;/td&gt;
+&lt;td&gt;Trả góp&lt;/td&gt;
+&lt;td&gt;Đánh giá sản phẩm&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Phiên bản 1 cho phép Lan đặt một đơn hàng bằng COD. Phiên bản 2 bổ sung “Lưu địa chỉ giao hàng” để Lan đỡ phải nhập lại khi mua lần sau. Nhóm có thể dùng bản đồ để thảo luận việc trì hoãn một user story, phát hiện khoảng trống và làm rõ phụ thuộc giữa các phiên bản.&lt;/p&gt;
+&lt;h3 id="khám-phá-và-chia-nhỏ-user-story"&gt;Khám phá và chia nhỏ user story
+&lt;/h3&gt;&lt;p&gt;Để tìm user story, nhóm xem xét từng công việc trong hành trình. Chẳng hạn, đặt hàng và thanh toán gồm các việc nhập thông tin giao hàng, chọn phương thức thanh toán, xác nhận đơn hàng và nhận kết quả thanh toán. Với mỗi công việc, nhóm khám phá nhu cầu cơ bản, biến thể, quy tắc nghiệp vụ và trường hợp ngoại lệ.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Câu hỏi khám phá&lt;/th&gt;
+&lt;th&gt;Ví dụ ở bước thanh toán&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Cách đơn giản nhất để hoàn thành là gì?&lt;/td&gt;
+&lt;td&gt;Trả tiền khi nhận hàng (COD)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Có những biến thể nào?&lt;/td&gt;
+&lt;td&gt;Ví điện tử hoặc trả góp&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Điều gì có thể cản trở người dùng?&lt;/td&gt;
+&lt;td&gt;Ví thiếu số dư hoặc mất kết nối khi xác nhận&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Quy tắc nghiệp vụ nào áp dụng?&lt;/td&gt;
+&lt;td&gt;Giới hạn giá trị đơn hàng có thể thanh toán bằng COD&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Điều gì giúp người dùng thao tác thuận tiện hơn?&lt;/td&gt;
+&lt;td&gt;Ghi nhớ phương thức thanh toán đã dùng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Mỗi user story cần đủ nhỏ để nhóm triển khai, kiểm thử và nhận phản hồi trong thời gian phù hợp. Nhóm có thể dùng INVEST để đánh giá user story, SPIDR để tìm cách chia nhỏ và &lt;em&gt;vertical slicing&lt;/em&gt; để mỗi phần vẫn hoạt động xuyên suốt các tầng cần thiết của hệ thống.&lt;/p&gt;
+&lt;h3 id="sai-lầm-khi-xây-dựng-user-story-map"&gt;Sai lầm khi xây dựng User Story Map
+&lt;/h3&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Cách làm&lt;/th&gt;
+&lt;th&gt;Hệ quả&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Bắt đầu từ danh sách chức năng&lt;/td&gt;
+&lt;td&gt;Nhóm bỏ sót nhu cầu đằng sau chức năng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Lập bản đồ theo mô-đun kỹ thuật&lt;/td&gt;
+&lt;td&gt;Nhóm khó thấy trình tự công việc của người dùng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Chỉ giao việc lập bản đồ cho Product Owner hoặc chuyên viên phân tích nghiệp vụ&lt;/td&gt;
+&lt;td&gt;Nhóm phát triển thiếu cơ hội thống nhất cách hiểu yêu cầu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Bỏ qua trường hợp ngoại lệ&lt;/td&gt;
+&lt;td&gt;Nhóm bỏ sót yêu cầu và rủi ro&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dùng bản đồ như đặc tả chi tiết&lt;/td&gt;
+&lt;td&gt;Nhóm dễ thiếu quy tắc nghiệp vụ và tiêu chí chấp nhận&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Nhóm dùng bản đồ làm ngữ cảnh chung khi phân tích nghiệp vụ, thiết kế hệ thống và kiểm thử.&lt;/p&gt;
+&lt;h2 id="chiến-lược-phát-hành-và-kiểm-chứng"&gt;Chiến lược phát hành và kiểm chứng
+&lt;/h2&gt;&lt;h3 id="lát-cắt-phát-hành"&gt;Lát cắt phát hành
+&lt;/h3&gt;&lt;p&gt;Chia lát cắt phát hành (&lt;em&gt;release slicing&lt;/em&gt;) là cách gom các user story từ nhiều bước của hành trình vào cùng một phiên bản. Trước khi chốt phạm vi, nhóm đi qua hành trình để kiểm tra người dùng có thể hoàn thành công việc với phiên bản đó hay chưa.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Phiên bản&lt;/th&gt;
+&lt;th&gt;Chia theo mô-đun&lt;/th&gt;
+&lt;th&gt;Chia theo giá trị sử dụng&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;1&lt;/td&gt;
+&lt;td&gt;Hoàn thiện tìm kiếm&lt;/td&gt;
+&lt;td&gt;Mua được hàng với luồng cơ bản và COD&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2&lt;/td&gt;
+&lt;td&gt;Hoàn thiện đặt hàng&lt;/td&gt;
+&lt;td&gt;Mua thuận tiện hơn với lọc giá, lưu địa chỉ và ví điện tử&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;3&lt;/td&gt;
+&lt;td&gt;Hoàn thiện thanh toán&lt;/td&gt;
+&lt;td&gt;Có gợi ý bằng AI, mua lại đơn cũ và trả góp&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;pre class="mermaid"&gt;
+flowchart TB
+subgraph V[&amp;#34;Theo giá trị sử dụng&amp;#34;]
+direction LR
+V1[&amp;#34;Phiên bản 1&amp;lt;br/&amp;gt;Tìm, đặt hàng và COD&amp;#34;] --&amp;gt; V2[&amp;#34;Phiên bản 2&amp;lt;br/&amp;gt;Lọc theo giá, lưu địa chỉ và ví điện tử&amp;#34;]
+V2 --&amp;gt; V3[&amp;#34;Phiên bản 3&amp;lt;br/&amp;gt;Gợi ý AI, mua lại đơn cũ và trả góp&amp;#34;]
+end
+subgraph M[&amp;#34;Theo mô-đun&amp;#34;]
+direction LR
+M1[&amp;#34;Phiên bản 1&amp;lt;br/&amp;gt;Tìm kiếm&amp;#34;] --&amp;gt; M2[&amp;#34;Phiên bản 2&amp;lt;br/&amp;gt;Đặt hàng&amp;#34;]
+M2 --&amp;gt; M3[&amp;#34;Phiên bản 3&amp;lt;br/&amp;gt;Thanh toán&amp;#34;]
+end
+&lt;/pre&gt;
+&lt;p&gt;Trong ví dụ chia theo giá trị, khách hàng mua được hàng ở phiên bản 1 và nhóm có thể quan sát một luồng mua hàng ngay từ lần phát hành đó.&lt;/p&gt;
+&lt;h3 id="ưu-tiên-user-story-trong-lát-cắt-phát-hành"&gt;Ưu tiên user story trong lát cắt phát hành
+&lt;/h3&gt;&lt;p&gt;Nhóm cân nhắc giá trị với người dùng, mục tiêu kinh doanh, chi phí, rủi ro và phụ thuộc khi ưu tiên user story. Một user story có giá trị riêng lẻ thấp vẫn có thể là điều kiện để người dùng hoàn thành hành trình.&lt;/p&gt;
+&lt;p&gt;Các kỹ thuật hỗ trợ ưu tiên gồm MoSCoW, so sánh giá trị với công sức (&lt;em&gt;value versus effort&lt;/em&gt;), Weighted Shortest Job First (WSJF) và mô hình Kano.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Cách làm&lt;/th&gt;
+&lt;th&gt;Hệ quả&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Đưa mọi user story vào MVP&lt;/td&gt;
+&lt;td&gt;Nhóm phát hành và kiểm chứng muộn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Chia phiên bản theo từng mô-đun&lt;/td&gt;
+&lt;td&gt;Người dùng có thể thiếu một bước để hoàn thành công việc&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Giữ nguyên bản đồ sau khi phản hồi cho thấy nhu cầu khác&lt;/td&gt;
+&lt;td&gt;Bản đồ không còn phản ánh những gì nhóm biết về người dùng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="walking-skeleton-mvp-và-mmf"&gt;Walking skeleton, MVP và MMF
+&lt;/h3&gt;&lt;p&gt;Ba khái niệm có thể trùng nhau về phạm vi. Nhóm phân biệt chúng theo mục đích của phần công việc.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Khái niệm&lt;/th&gt;
+&lt;th&gt;Mục đích&lt;/th&gt;
+&lt;th&gt;Ví dụ với ứng dụng mua sắm&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Walking skeleton&lt;/td&gt;
+&lt;td&gt;Kiểm chứng một luồng kỹ thuật tối thiểu xuyên suốt hệ thống&lt;/td&gt;
+&lt;td&gt;Đặt một đơn COD từ đầu đến cuối với dữ liệu mẫu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Minimum viable product (MVP)&lt;/td&gt;
+&lt;td&gt;Kiểm chứng giả thuyết sản phẩm&lt;/td&gt;
+&lt;td&gt;Phát hành một luồng đặt hàng cơ bản để quan sát hành vi mua hàng thực tế&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Minimum marketable feature (MMF)&lt;/td&gt;
+&lt;td&gt;Cung cấp một phần chức năng có giá trị thị trường&lt;/td&gt;
+&lt;td&gt;Lưu địa chỉ giao hàng để khách mua lại đỡ phải nhập thông tin&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Ví dụ, walking skeleton có thể đủ để nhóm kiểm chứng kiến trúc và khả năng tích hợp trước khi luồng mua hàng sẵn sàng cho khách hàng sử dụng.&lt;/p&gt;
+&lt;h3 id="kế-hoạch-kiểm-chứng"&gt;Kế hoạch kiểm chứng
+&lt;/h3&gt;&lt;p&gt;Kế hoạch kiểm chứng (&lt;em&gt;learning strategy&lt;/em&gt;) xác định giả thuyết cần kiểm chứng và cách thu thập bằng chứng. Trong ví dụ mua sắm, nhóm giả định khách hàng bỏ giỏ hàng vì quy trình thanh toán phức tạp. Nhóm có thể dùng bản mẫu (&lt;em&gt;prototype&lt;/em&gt;) để quan sát thao tác và thu thập phản hồi, hoặc dùng MVP để đo hành vi mua hàng thực tế.&lt;/p&gt;
+&lt;p&gt;Các chỉ số và phản hồi có thể theo dõi với MVP gồm tỷ lệ hoàn tất đơn hàng, thời gian thanh toán, tỷ lệ bỏ giỏ hàng và phản hồi của khách hàng. Theo chu trình Build–Measure–Learn, nhóm xây dựng MVP, thu thập dữ liệu rồi đánh giá lại giả thuyết để điều chỉnh sản phẩm.&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+H[&amp;#34;Giả thuyết&amp;lt;br/&amp;gt;Thanh toán phức tạp khiến khách bỏ giỏ&amp;#34;] --&amp;gt; B[&amp;#34;Xây dựng&amp;lt;br/&amp;gt;MVP&amp;#34;]
+B --&amp;gt; M[&amp;#34;Đo lường&amp;lt;br/&amp;gt;Tỷ lệ bỏ giỏ và thời gian thanh toán&amp;#34;]
+M --&amp;gt; L[&amp;#34;Học hỏi&amp;lt;br/&amp;gt;Giữ, sửa hoặc bỏ giả thuyết&amp;#34;]
+L --&amp;gt; H
+&lt;/pre&gt;
+&lt;h3 id="kế-hoạch-triển-khai"&gt;Kế hoạch triển khai
+&lt;/h3&gt;&lt;p&gt;Kế hoạch triển khai (&lt;em&gt;development strategy&lt;/em&gt;) xác định thứ tự xây dựng trong một lát cắt phát hành. Nhóm cân nhắc phụ thuộc giữa các user story và thử sớm những phần có rủi ro kỹ thuật. Việc tích hợp một luồng cơ bản từ đầu giúp nhóm phát hiện vấn đề trước khi hoàn thiện từng chức năng.&lt;/p&gt;
+&lt;p&gt;Jeff Patton dùng ba giai đoạn của một ván cờ để mô tả cách triển khai này.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Giai đoạn&lt;/th&gt;
+&lt;th&gt;Trọng tâm&lt;/th&gt;
+&lt;th&gt;Ví dụ với phiên bản 1&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Khai cuộc (&lt;em&gt;opening game&lt;/em&gt;)&lt;/td&gt;
+&lt;td&gt;Dựng luồng tối thiểu và xử lý sớm rủi ro&lt;/td&gt;
+&lt;td&gt;Đặt một đơn COD với dữ liệu mẫu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Trung cuộc (&lt;em&gt;midgame&lt;/em&gt;)&lt;/td&gt;
+&lt;td&gt;Bổ sung chức năng, biến thể và quy tắc còn thiếu&lt;/td&gt;
+&lt;td&gt;Kiểm tra tồn kho và xử lý địa chỉ không hợp lệ&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Tàn cuộc (&lt;em&gt;endgame&lt;/em&gt;)&lt;/td&gt;
+&lt;td&gt;Hoàn thiện trải nghiệm, hiệu năng và chất lượng&lt;/td&gt;
+&lt;td&gt;Tối ưu thao tác trên điện thoại và cải thiện thông báo lỗi&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="kết-luận"&gt;Kết luận
+&lt;/h2&gt;&lt;p&gt;Khi chốt phạm vi phát hành, nhóm có thể dùng User Story Map để xác định người dùng sẽ làm được việc gì với phiên bản đó. Trong ví dụ mua sắm, phiên bản đầu tiên cho phép khách hàng tìm sản phẩm, đặt đơn, trả tiền khi nhận hàng và theo dõi đơn hàng.&lt;/p&gt;
+&lt;h2 id="tài-liệu-tham-khảo"&gt;Tài liệu tham khảo
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;Jeff Patton. &lt;em&gt;User Story Mapping: Discover the Whole Story, Build the Right Product&lt;/em&gt;. 2014.&lt;/li&gt;
+&lt;li&gt;Gojko Adzic. &lt;em&gt;Impact Mapping: Making a Big Impact with Software Products and Projects&lt;/em&gt;. 2012.&lt;/li&gt;
+&lt;li&gt;Eric Ries. &lt;em&gt;The Lean Startup&lt;/em&gt;. 2011.&lt;/li&gt;
+&lt;li&gt;Clayton Christensen và cộng sự. &lt;em&gt;Competing Against Luck&lt;/em&gt;. 2016.&lt;/li&gt;
+&lt;li&gt;Ken Schwaber và Jeff Sutherland. &lt;em&gt;The Scrum Guide&lt;/em&gt;. 2020.&lt;/li&gt;
+&lt;/ol&gt;</description></item></channel></rss>

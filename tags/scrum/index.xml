@@ -1,0 +1,1271 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Scrum on phongthien</title><link>https://phongthien99.github.io/tags/scrum/</link><description>Recent content in Scrum on phongthien</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://phongthien99.github.io/tags/scrum/index.xml" rel="self" type="application/rss+xml"/><item><title>User Story Mapping: From Discovery to Value Delivery</title><link>https://phongthien99.github.io/posts/user-story-mapping-from-discovery-to-value-delivery/</link><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate><guid>https://phongthien99.github.io/posts/user-story-mapping-from-discovery-to-value-delivery/</guid><description>&lt;h1 id="user-story-mapping-from-discovery-to-value-delivery"&gt;User Story Mapping: From Discovery to Value Delivery
+&lt;/h1&gt;&lt;p&gt;User Story Mapping là kỹ thuật sắp xếp user story theo hành trình người dùng. Bản đồ giúp Product Owner và nhóm phát triển thấy các chức năng cần phối hợp để người dùng hoàn thành công việc. Nhóm dựa vào đó để quyết định phạm vi của từng phiên bản.&lt;/p&gt;
+&lt;p&gt;Bài viết dùng ví dụ ứng dụng mua sắm trực tuyến dành cho người bận rộn. Nhóm đặt mục tiêu tăng tỷ lệ hoàn tất đơn hàng và dùng bản đồ để xác định phiên bản đầu tiên cần những gì để khách có thể mua hàng.&lt;/p&gt;
+&lt;h2 id="giới-hạn-của-product-backlog-dạng-danh-sách"&gt;Giới hạn của Product Backlog dạng danh sách
+&lt;/h2&gt;&lt;p&gt;Product Backlog cho nhóm biết thứ tự thực hiện các hạng mục. Khi các epic, feature và user story chỉ xuất hiện trong một danh sách, nhóm khó nhận ra bước còn thiếu trong hành trình hoặc những hạng mục phải kết hợp để tạo giá trị.&lt;/p&gt;
+&lt;p&gt;Ví dụ, nhóm có thể hoàn thành tìm kiếm, lọc và gợi ý sản phẩm trong khi khách hàng vẫn chưa đặt được đơn vì thiếu bước thanh toán. Tiến độ của từng hạng mục chỉ cho biết nhóm đã làm xong việc gì. Để quyết định phạm vi phát hành, nhóm còn cần biết khách hàng có thể hoàn thành công việc nào.&lt;/p&gt;
+&lt;p&gt;Khi thiếu góc nhìn toàn hành trình, nhóm dễ đưa quá nhiều chức năng vào sản phẩm khả dụng tối thiểu (minimum viable product, MVP) hoặc chia phiên bản theo mô-đun. Cả hai cách đều khiến nhóm mất thêm thời gian trước khi có thể kiểm chứng giá trị với người dùng.&lt;/p&gt;
+&lt;h2 id="khám-phá-người-dùng-và-mục-tiêu"&gt;Khám phá người dùng và mục tiêu
+&lt;/h2&gt;&lt;p&gt;Nhóm có thể bắt đầu User Story Map khi đã xác định được người dùng, nhu cầu và mục tiêu sản phẩm. Các kỹ thuật khám phá cung cấp những góc nhìn khác nhau về ba yếu tố này. Nhóm cập nhật bản đồ khi có thêm bằng chứng hoặc phản hồi.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Đầu vào&lt;/th&gt;
+&lt;th&gt;Câu hỏi cần trả lời&lt;/th&gt;
+&lt;th&gt;Dùng trong User Story Map&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Product Vision&lt;/td&gt;
+&lt;td&gt;Sản phẩm hướng tới giá trị nào?&lt;/td&gt;
+&lt;td&gt;Định hướng cho bản đồ&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Product Goal&lt;/td&gt;
+&lt;td&gt;Sản phẩm cần đạt mục tiêu gì?&lt;/td&gt;
+&lt;td&gt;Xác định phạm vi&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Persona&lt;/td&gt;
+&lt;td&gt;Sản phẩm phục vụ ai?&lt;/td&gt;
+&lt;td&gt;Xác định nhóm người dùng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Empathy Map&lt;/td&gt;
+&lt;td&gt;Người dùng nói, nghĩ, làm và cảm thấy gì?&lt;/td&gt;
+&lt;td&gt;Tìm nhu cầu và khó khăn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Jobs to Be Done (JTBD)&lt;/td&gt;
+&lt;td&gt;Người dùng muốn hoàn thành việc gì?&lt;/td&gt;
+&lt;td&gt;Đánh giá giá trị của từng lát cắt phát hành&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Customer Journey Map&lt;/td&gt;
+&lt;td&gt;Người dùng trải qua những bước và khó khăn nào?&lt;/td&gt;
+&lt;td&gt;Xác định hoạt động và công việc chính&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Impact Map&lt;/td&gt;
+&lt;td&gt;Cần thay đổi hành vi nào?&lt;/td&gt;
+&lt;td&gt;Đánh giá user story theo mục tiêu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+A[&amp;#34;Product Vision&amp;lt;br/&amp;gt;Product Goal&amp;#34;] --&amp;gt; S[&amp;#34;User Story Map&amp;#34;]
+B[&amp;#34;Persona&amp;lt;br/&amp;gt;Empathy Map&amp;#34;] --&amp;gt; S
+C[&amp;#34;Jobs to Be Done&amp;#34;] --&amp;gt; S
+D[&amp;#34;Customer Journey Map&amp;#34;] --&amp;gt; S
+E[&amp;#34;Impact Map&amp;#34;] --&amp;gt; S
+S --&amp;gt; R[&amp;#34;Lát cắt phát hành&amp;#34;]
+R -.-&amp;gt;|Phản hồi| S
+&lt;/pre&gt;
+&lt;h3 id="product-vision-và-product-goal"&gt;Product Vision và Product Goal
+&lt;/h3&gt;&lt;p&gt;Product Vision mô tả định hướng dài hạn và giá trị mà sản phẩm muốn mang lại. Với ứng dụng mua sắm, định hướng là giúp người bận rộn mua hàng nhanh, thuận tiện và an toàn.&lt;/p&gt;
+&lt;p&gt;Product Goal cụ thể hóa định hướng thành một mục tiêu để nhóm theo đuổi. Trong ví dụ này, mục tiêu là tăng tỷ lệ hoàn tất đơn hàng. Nhóm dùng mục tiêu đó để chọn những hoạt động cần đưa vào bản đồ.&lt;/p&gt;
+&lt;p&gt;Nhóm có thể dùng các kỹ thuật sau để làm rõ Product Vision.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Elevator pitch&lt;/strong&gt; tóm tắt khách hàng mục tiêu, nhu cầu, giải pháp, lợi ích và điểm khác biệt.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Product vision box&lt;/strong&gt; mô phỏng bao bì sản phẩm để xác định những lợi ích quan trọng nhất.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Product charter&lt;/strong&gt; giúp nhóm thống nhất mục tiêu, định hướng và tiêu chí thành công.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="persona-và-empathy-map"&gt;Persona và Empathy Map
+&lt;/h3&gt;&lt;p&gt;Persona là hình mẫu đại diện cho một nhóm người dùng dựa trên dữ liệu nghiên cứu. Bài viết dùng persona giả định để minh họa cách đưa bối cảnh, hành vi và nhu cầu của người dùng vào bản đồ.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Thuộc tính&lt;/th&gt;
+&lt;th&gt;Ví dụ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Tên và nghề nghiệp&lt;/td&gt;
+&lt;td&gt;Lan, 34 tuổi, nhân viên văn phòng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Bối cảnh&lt;/td&gt;
+&lt;td&gt;Bận rộn với công việc và gia đình&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Hành vi&lt;/td&gt;
+&lt;td&gt;Mua sắm bằng điện thoại vào buổi tối&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Mục tiêu&lt;/td&gt;
+&lt;td&gt;Hoàn thành việc mua hàng nhanh&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Khó khăn&lt;/td&gt;
+&lt;td&gt;Quy trình thanh toán phức tạp và phải nhập lại thông tin&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Empathy Map ghi lại những gì người dùng nói, nghĩ, làm và cảm thấy. Các ví dụ của Lan giúp nhóm xác định những giả thuyết cần kiểm chứng.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Khía cạnh&lt;/th&gt;
+&lt;th&gt;Ví dụ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Nói&lt;/td&gt;
+&lt;td&gt;Tôi có ít thời gian mua sắm.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Nghĩ&lt;/td&gt;
+&lt;td&gt;Liệu thanh toán có an toàn không?&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Làm&lt;/td&gt;
+&lt;td&gt;So sánh sản phẩm và đọc đánh giá.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Cảm thấy&lt;/td&gt;
+&lt;td&gt;Khó chịu khi phải nhập lại địa chỉ.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Nhóm có thể kiểm chứng các giả thuyết qua phỏng vấn, quan sát hoặc dữ liệu sử dụng. Nếu việc nhập lại địa chỉ thường làm người mua mất thời gian, nhóm có cơ sở để thêm user story “Lưu địa chỉ giao hàng”.&lt;/p&gt;
+&lt;h3 id="jobs-to-be-done"&gt;Jobs to Be Done
+&lt;/h3&gt;&lt;p&gt;Jobs to Be Done (JTBD) làm rõ công việc người dùng muốn hoàn thành trong một hoàn cảnh cụ thể. Trong ví dụ mua sắm, công việc của Lan là mua được những món cần thiết trong thời gian ngắn vào buổi tối để dành thêm thời gian cho gia đình.&lt;/p&gt;
+&lt;p&gt;Nhóm có thể dùng nhu cầu đó để đánh giá một lát cắt phát hành. Ví dụ, trước khi thêm nhiều bộ lọc, nhóm xem khách hàng có thể tìm được sản phẩm phù hợp và hoàn tất đơn hàng trong thời gian họ có hay chưa.&lt;/p&gt;
+&lt;h3 id="customer-journey-map"&gt;Customer Journey Map
+&lt;/h3&gt;&lt;p&gt;Customer Journey Map mô tả trải nghiệm qua từng giai đoạn, gồm hành động, điểm chạm, cảm xúc và khó khăn. Với ứng dụng mua sắm, nhóm có thể dùng các hành động chính làm khung cho User Story Map và dùng các khó khăn để khám phá user story.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Giai đoạn&lt;/th&gt;
+&lt;th&gt;Hành động&lt;/th&gt;
+&lt;th&gt;Điểm chạm&lt;/th&gt;
+&lt;th&gt;Cảm xúc&lt;/th&gt;
+&lt;th&gt;Khó khăn&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Tìm sản phẩm&lt;/td&gt;
+&lt;td&gt;Tìm kiếm&lt;/td&gt;
+&lt;td&gt;Trang tìm kiếm&lt;/td&gt;
+&lt;td&gt;Choáng ngợp&lt;/td&gt;
+&lt;td&gt;Quá nhiều kết quả&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Chọn sản phẩm&lt;/td&gt;
+&lt;td&gt;Xem và so sánh&lt;/td&gt;
+&lt;td&gt;Trang chi tiết sản phẩm&lt;/td&gt;
+&lt;td&gt;Phân vân&lt;/td&gt;
+&lt;td&gt;Thiếu thông tin&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Đặt hàng&lt;/td&gt;
+&lt;td&gt;Thêm vào giỏ, nhập địa chỉ&lt;/td&gt;
+&lt;td&gt;Giỏ hàng&lt;/td&gt;
+&lt;td&gt;Khó chịu&lt;/td&gt;
+&lt;td&gt;Phải nhập lại địa chỉ&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Thanh toán&lt;/td&gt;
+&lt;td&gt;Chọn phương thức, xác nhận&lt;/td&gt;
+&lt;td&gt;Trang thanh toán&lt;/td&gt;
+&lt;td&gt;Lo lắng&lt;/td&gt;
+&lt;td&gt;Nhiều bước và lo ngại về an toàn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Nhận hàng&lt;/td&gt;
+&lt;td&gt;Theo dõi đơn hàng&lt;/td&gt;
+&lt;td&gt;Trang đơn hàng và thông báo&lt;/td&gt;
+&lt;td&gt;Sốt ruột&lt;/td&gt;
+&lt;td&gt;Thiếu thông tin về thời gian giao&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="impact-mapping"&gt;Impact Mapping
+&lt;/h3&gt;&lt;p&gt;Impact Mapping là kỹ thuật do Gojko Adzic phát triển để liên kết mục tiêu kinh doanh với thay đổi hành vi. Nhóm dùng Impact Map để đánh giá một đề xuất theo tác động mà đề xuất đó có thể tạo ra.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tầng&lt;/th&gt;
+&lt;th&gt;Ví dụ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Mục tiêu (why)&lt;/td&gt;
+&lt;td&gt;Tăng tỷ lệ hoàn tất đơn hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Đối tượng (who)&lt;/td&gt;
+&lt;td&gt;Người mua hàng bận rộn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Tác động (how)&lt;/td&gt;
+&lt;td&gt;Hoàn tất thanh toán trong một lần hoặc chọn được sản phẩm nhanh hơn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Hạng mục (what)&lt;/td&gt;
+&lt;td&gt;Lưu địa chỉ giao hàng, thanh toán nhanh, lọc theo giá hoặc so sánh sản phẩm&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+G[&amp;#34;Mục tiêu&amp;lt;br/&amp;gt;Tăng tỷ lệ hoàn tất đơn hàng&amp;#34;] --&amp;gt; A[&amp;#34;Đối tượng&amp;lt;br/&amp;gt;Người mua hàng bận rộn&amp;#34;]
+A --&amp;gt; I1[&amp;#34;Tác động&amp;lt;br/&amp;gt;Hoàn tất thanh toán trong một lần&amp;#34;]
+A --&amp;gt; I2[&amp;#34;Tác động&amp;lt;br/&amp;gt;Chọn được sản phẩm nhanh hơn&amp;#34;]
+I1 --&amp;gt; D1[&amp;#34;Lưu địa chỉ giao hàng&amp;#34;]
+I1 --&amp;gt; D2[&amp;#34;Thanh toán nhanh&amp;#34;]
+I2 --&amp;gt; D3[&amp;#34;Lọc theo giá&amp;#34;]
+I2 --&amp;gt; D4[&amp;#34;So sánh sản phẩm&amp;#34;]
+&lt;/pre&gt;
+&lt;p&gt;Trong ví dụ này, “hoàn tất thanh toán trong một lần” là thay đổi hành vi cần quan sát. “Lưu địa chỉ giao hàng” là một hạng mục nhóm có thể thử để tạo ra thay đổi đó. Mối liên hệ này giúp nhóm hạn chế việc mở rộng phạm vi hoặc thêm chi tiết thiếu căn cứ.&lt;/p&gt;
+&lt;h2 id="cấu-trúc-và-cách-xây-dựng-user-story-map"&gt;Cấu trúc và cách xây dựng User Story Map
+&lt;/h2&gt;&lt;p&gt;Jeff Patton phổ biến User Story Mapping như một cách để nhóm cùng hiểu hành trình người dùng và những gì cần xây dựng. User Story Map sắp xếp hoạt động và công việc theo trình tự từ trái sang phải. Theo chiều dọc, bản đồ thể hiện các user story chi tiết, mức độ ưu tiên và phạm vi phát hành.&lt;/p&gt;
+&lt;h3 id="user-story-map-và-product-backlog"&gt;User Story Map và Product Backlog
+&lt;/h3&gt;&lt;p&gt;User Story Map cho thấy các user story liên quan với nhau thế nào trong hành trình. Product Backlog là danh sách có thứ tự mà nhóm liên tục bổ sung và điều chỉnh để quản lý công việc cải thiện sản phẩm.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tiêu chí&lt;/th&gt;
+&lt;th&gt;User Story Map&lt;/th&gt;
+&lt;th&gt;Product Backlog&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Cấu trúc&lt;/td&gt;
+&lt;td&gt;Bản đồ hai chiều&lt;/td&gt;
+&lt;td&gt;Danh sách có thứ tự&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Ngữ cảnh&lt;/td&gt;
+&lt;td&gt;Hành trình và mối quan hệ giữa các user story&lt;/td&gt;
+&lt;td&gt;Từng hạng mục công việc&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Lập kế hoạch phát hành&lt;/td&gt;
+&lt;td&gt;Gom các user story thành lát cắt có giá trị&lt;/td&gt;
+&lt;td&gt;Chọn và sắp xếp các hạng mục cần triển khai&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Làm rõ yêu cầu&lt;/td&gt;
+&lt;td&gt;Khám phá yêu cầu trong toàn bộ hành trình&lt;/td&gt;
+&lt;td&gt;Làm rõ từng hạng mục&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="user-story-map-customer-journey-map-và-impact-map"&gt;User Story Map, Customer Journey Map và Impact Map
+&lt;/h3&gt;&lt;p&gt;Ba loại bản đồ giúp nhóm trả lời các câu hỏi khác nhau về cùng một sản phẩm.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Bản đồ&lt;/th&gt;
+&lt;th&gt;Câu hỏi chính&lt;/th&gt;
+&lt;th&gt;Ví dụ với ứng dụng mua sắm&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Customer Journey Map&lt;/td&gt;
+&lt;td&gt;Người dùng trải nghiệm điều gì?&lt;/td&gt;
+&lt;td&gt;Lan thấy phiền khi phải nhập lại địa chỉ giao hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Impact Map&lt;/td&gt;
+&lt;td&gt;Cần tạo ra thay đổi hành vi nào?&lt;/td&gt;
+&lt;td&gt;Lan hoàn tất thanh toán trong một lần&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;User Story Map&lt;/td&gt;
+&lt;td&gt;Cần xây dựng gì để người dùng hoàn thành công việc?&lt;/td&gt;
+&lt;td&gt;Nhập địa chỉ ở phiên bản đầu tiên, lưu địa chỉ ở phiên bản tiếp theo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="hoạt-động-công-việc-và-user-story"&gt;Hoạt động, công việc và user story
+&lt;/h3&gt;&lt;p&gt;User Story Map thường có ba tầng. Hai tầng đầu tạo thành khung hành trình (&lt;em&gt;backbone&lt;/em&gt;). Tầng còn lại chứa các user story mà nhóm sắp xếp theo mức độ cần thiết và phạm vi phát hành.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tầng&lt;/th&gt;
+&lt;th&gt;Vai trò&lt;/th&gt;
+&lt;th&gt;Ví dụ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Hoạt động (activity)&lt;/td&gt;
+&lt;td&gt;Nhóm các công việc liên quan&lt;/td&gt;
+&lt;td&gt;Tìm sản phẩm&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Công việc (user task)&lt;/td&gt;
+&lt;td&gt;Mô tả việc cụ thể người dùng thực hiện&lt;/td&gt;
+&lt;td&gt;Tìm kiếm theo nhu cầu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;User story&lt;/td&gt;
+&lt;td&gt;Mô tả một nhu cầu hoặc khả năng cụ thể&lt;/td&gt;
+&lt;td&gt;Tìm theo tên sản phẩm&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;pre class="mermaid"&gt;
+flowchart TB
+A1[&amp;#34;Hoạt động&amp;lt;br/&amp;gt;Tìm sản phẩm&amp;#34;] --&amp;gt; T1[&amp;#34;Công việc&amp;lt;br/&amp;gt;Tìm kiếm theo nhu cầu&amp;#34;]
+A2[&amp;#34;Hoạt động&amp;lt;br/&amp;gt;Chọn sản phẩm&amp;#34;] --&amp;gt; T2[&amp;#34;Công việc&amp;lt;br/&amp;gt;Xem và so sánh&amp;#34;]
+T1 --&amp;gt; S1[&amp;#34;Tìm theo tên sản phẩm&amp;#34;]
+T1 --&amp;gt; S2[&amp;#34;Lọc theo giá&amp;#34;]
+T2 --&amp;gt; S3[&amp;#34;Xem chi tiết sản phẩm&amp;#34;]
+T2 --&amp;gt; S4[&amp;#34;So sánh sản phẩm&amp;#34;]
+&lt;/pre&gt;
+&lt;p&gt;Nhóm đọc khung hành trình từ trái sang phải theo trình tự người dùng thực hiện công việc (&lt;em&gt;narrative flow&lt;/em&gt;). Với ứng dụng mua sắm, trình tự là tìm sản phẩm, chọn sản phẩm, đặt hàng, thanh toán rồi nhận hàng. Các bước này mô tả hành động của người mua, nên nhóm có thể theo dõi hành trình xuyên qua nhiều mô-đun kỹ thuật.&lt;/p&gt;
+&lt;h3 id="sáu-bước-xây-dựng-và-sử-dụng-user-story-map"&gt;Sáu bước xây dựng và sử dụng User Story Map
+&lt;/h3&gt;&lt;p&gt;Jeff Patton mô tả sáu bước để nhóm xác định vấn đề, xây dựng bản đồ và lập kế hoạch. Nhóm cùng thực hiện các bước và có thể quay lại một bước khi hiểu thêm về sản phẩm.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Xác định vấn đề&lt;/strong&gt; (&lt;em&gt;frame the problem&lt;/em&gt;). Làm rõ người dùng, vấn đề và mục tiêu để giới hạn phạm vi khám phá.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lập bản đồ tổng thể&lt;/strong&gt; (&lt;em&gt;map the big picture&lt;/em&gt;). Sắp xếp các hoạt động và công việc chính thành khung hành trình.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Khám phá chi tiết&lt;/strong&gt; (&lt;em&gt;explore&lt;/em&gt;). Tìm thêm nhu cầu, biến thể và trường hợp ngoại lệ để viết user story.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Chia lát cắt phát hành&lt;/strong&gt; (&lt;em&gt;slice out a release strategy&lt;/em&gt;). Gom các user story thành những phiên bản có giá trị sử dụng.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lập kế hoạch kiểm chứng&lt;/strong&gt; (&lt;em&gt;slice out a learning strategy&lt;/em&gt;). Xác định giả thuyết cần kiểm chứng và cách thu thập bằng chứng.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lập kế hoạch triển khai&lt;/strong&gt; (&lt;em&gt;slice out a development strategy&lt;/em&gt;). Xác định thứ tự xây dựng dựa trên rủi ro và phụ thuộc.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+B1[&amp;#34;1. Xác định vấn đề&amp;#34;] --&amp;gt; B2[&amp;#34;2. Lập bản đồ tổng thể&amp;#34;]
+B2 --&amp;gt; B3[&amp;#34;3. Khám phá chi tiết&amp;#34;]
+B3 --&amp;gt; B4[&amp;#34;4. Chia lát cắt phát hành&amp;#34;]
+B4 --&amp;gt; B5[&amp;#34;5. Lập kế hoạch kiểm chứng&amp;#34;]
+B5 --&amp;gt; B6[&amp;#34;6. Lập kế hoạch triển khai&amp;#34;]
+B6 -.-&amp;gt;|Điều chỉnh khi có thông tin mới| B1
+&lt;/pre&gt;
+&lt;h3 id="ví-dụ-user-story-map-cho-ứng-dụng-mua-sắm"&gt;Ví dụ User Story Map cho ứng dụng mua sắm
+&lt;/h3&gt;&lt;p&gt;Hàng tiêu đề ghi các hoạt động. Hàng “Công việc” ghi việc người mua làm trong từng hoạt động. Hai hàng này tạo thành khung hành trình. Mỗi hàng “Phiên bản” là một lát cắt phát hành.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tầng&lt;/th&gt;
+&lt;th&gt;Tìm sản phẩm&lt;/th&gt;
+&lt;th&gt;Chọn sản phẩm&lt;/th&gt;
+&lt;th&gt;Đặt hàng&lt;/th&gt;
+&lt;th&gt;Thanh toán&lt;/th&gt;
+&lt;th&gt;Nhận hàng&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Công việc&lt;/td&gt;
+&lt;td&gt;Tìm kiếm theo nhu cầu&lt;/td&gt;
+&lt;td&gt;Xem và so sánh&lt;/td&gt;
+&lt;td&gt;Quản lý giỏ hàng và nhập thông tin giao hàng&lt;/td&gt;
+&lt;td&gt;Chọn phương thức và xác nhận&lt;/td&gt;
+&lt;td&gt;Theo dõi đơn hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Phiên bản 1&lt;/td&gt;
+&lt;td&gt;Tìm theo tên&lt;/td&gt;
+&lt;td&gt;Xem chi tiết&lt;/td&gt;
+&lt;td&gt;Thêm vào giỏ, nhập địa chỉ giao hàng&lt;/td&gt;
+&lt;td&gt;Trả tiền khi nhận hàng (COD)&lt;/td&gt;
+&lt;td&gt;Xem trạng thái đơn hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Phiên bản 2&lt;/td&gt;
+&lt;td&gt;Lọc theo giá&lt;/td&gt;
+&lt;td&gt;So sánh sản phẩm&lt;/td&gt;
+&lt;td&gt;Sửa số lượng và lưu địa chỉ giao hàng&lt;/td&gt;
+&lt;td&gt;Thanh toán bằng ví điện tử&lt;/td&gt;
+&lt;td&gt;Nhận thông báo giao hàng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Phiên bản 3&lt;/td&gt;
+&lt;td&gt;Nhận gợi ý bằng AI&lt;/td&gt;
+&lt;td&gt;Lưu sản phẩm yêu thích&lt;/td&gt;
+&lt;td&gt;Mua lại đơn cũ&lt;/td&gt;
+&lt;td&gt;Trả góp&lt;/td&gt;
+&lt;td&gt;Đánh giá sản phẩm&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Phiên bản 1 cho phép Lan đặt một đơn hàng bằng COD. Phiên bản 2 bổ sung “Lưu địa chỉ giao hàng” để Lan đỡ phải nhập lại khi mua lần sau. Nhóm có thể dùng bản đồ để thảo luận việc trì hoãn một user story, phát hiện khoảng trống và làm rõ phụ thuộc giữa các phiên bản.&lt;/p&gt;
+&lt;h3 id="khám-phá-và-chia-nhỏ-user-story"&gt;Khám phá và chia nhỏ user story
+&lt;/h3&gt;&lt;p&gt;Để tìm user story, nhóm xem xét từng công việc trong hành trình. Chẳng hạn, đặt hàng và thanh toán gồm các việc nhập thông tin giao hàng, chọn phương thức thanh toán, xác nhận đơn hàng và nhận kết quả thanh toán. Với mỗi công việc, nhóm khám phá nhu cầu cơ bản, biến thể, quy tắc nghiệp vụ và trường hợp ngoại lệ.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Câu hỏi khám phá&lt;/th&gt;
+&lt;th&gt;Ví dụ ở bước thanh toán&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Cách đơn giản nhất để hoàn thành là gì?&lt;/td&gt;
+&lt;td&gt;Trả tiền khi nhận hàng (COD)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Có những biến thể nào?&lt;/td&gt;
+&lt;td&gt;Ví điện tử hoặc trả góp&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Điều gì có thể cản trở người dùng?&lt;/td&gt;
+&lt;td&gt;Ví thiếu số dư hoặc mất kết nối khi xác nhận&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Quy tắc nghiệp vụ nào áp dụng?&lt;/td&gt;
+&lt;td&gt;Giới hạn giá trị đơn hàng có thể thanh toán bằng COD&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Điều gì giúp người dùng thao tác thuận tiện hơn?&lt;/td&gt;
+&lt;td&gt;Ghi nhớ phương thức thanh toán đã dùng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Mỗi user story cần đủ nhỏ để nhóm triển khai, kiểm thử và nhận phản hồi trong thời gian phù hợp. Nhóm có thể dùng INVEST để đánh giá user story, SPIDR để tìm cách chia nhỏ và &lt;em&gt;vertical slicing&lt;/em&gt; để mỗi phần vẫn hoạt động xuyên suốt các tầng cần thiết của hệ thống.&lt;/p&gt;
+&lt;h3 id="sai-lầm-khi-xây-dựng-user-story-map"&gt;Sai lầm khi xây dựng User Story Map
+&lt;/h3&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Cách làm&lt;/th&gt;
+&lt;th&gt;Hệ quả&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Bắt đầu từ danh sách chức năng&lt;/td&gt;
+&lt;td&gt;Nhóm bỏ sót nhu cầu đằng sau chức năng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Lập bản đồ theo mô-đun kỹ thuật&lt;/td&gt;
+&lt;td&gt;Nhóm khó thấy trình tự công việc của người dùng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Chỉ giao việc lập bản đồ cho Product Owner hoặc chuyên viên phân tích nghiệp vụ&lt;/td&gt;
+&lt;td&gt;Nhóm phát triển thiếu cơ hội thống nhất cách hiểu yêu cầu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Bỏ qua trường hợp ngoại lệ&lt;/td&gt;
+&lt;td&gt;Nhóm bỏ sót yêu cầu và rủi ro&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dùng bản đồ như đặc tả chi tiết&lt;/td&gt;
+&lt;td&gt;Nhóm dễ thiếu quy tắc nghiệp vụ và tiêu chí chấp nhận&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Nhóm dùng bản đồ làm ngữ cảnh chung khi phân tích nghiệp vụ, thiết kế hệ thống và kiểm thử.&lt;/p&gt;
+&lt;h2 id="chiến-lược-phát-hành-và-kiểm-chứng"&gt;Chiến lược phát hành và kiểm chứng
+&lt;/h2&gt;&lt;h3 id="lát-cắt-phát-hành"&gt;Lát cắt phát hành
+&lt;/h3&gt;&lt;p&gt;Chia lát cắt phát hành (&lt;em&gt;release slicing&lt;/em&gt;) là cách gom các user story từ nhiều bước của hành trình vào cùng một phiên bản. Trước khi chốt phạm vi, nhóm đi qua hành trình để kiểm tra người dùng có thể hoàn thành công việc với phiên bản đó hay chưa.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Phiên bản&lt;/th&gt;
+&lt;th&gt;Chia theo mô-đun&lt;/th&gt;
+&lt;th&gt;Chia theo giá trị sử dụng&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;1&lt;/td&gt;
+&lt;td&gt;Hoàn thiện tìm kiếm&lt;/td&gt;
+&lt;td&gt;Mua được hàng với luồng cơ bản và COD&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2&lt;/td&gt;
+&lt;td&gt;Hoàn thiện đặt hàng&lt;/td&gt;
+&lt;td&gt;Mua thuận tiện hơn với lọc giá, lưu địa chỉ và ví điện tử&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;3&lt;/td&gt;
+&lt;td&gt;Hoàn thiện thanh toán&lt;/td&gt;
+&lt;td&gt;Có gợi ý bằng AI, mua lại đơn cũ và trả góp&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;pre class="mermaid"&gt;
+flowchart TB
+subgraph V[&amp;#34;Theo giá trị sử dụng&amp;#34;]
+direction LR
+V1[&amp;#34;Phiên bản 1&amp;lt;br/&amp;gt;Tìm, đặt hàng và COD&amp;#34;] --&amp;gt; V2[&amp;#34;Phiên bản 2&amp;lt;br/&amp;gt;Lọc theo giá, lưu địa chỉ và ví điện tử&amp;#34;]
+V2 --&amp;gt; V3[&amp;#34;Phiên bản 3&amp;lt;br/&amp;gt;Gợi ý AI, mua lại đơn cũ và trả góp&amp;#34;]
+end
+subgraph M[&amp;#34;Theo mô-đun&amp;#34;]
+direction LR
+M1[&amp;#34;Phiên bản 1&amp;lt;br/&amp;gt;Tìm kiếm&amp;#34;] --&amp;gt; M2[&amp;#34;Phiên bản 2&amp;lt;br/&amp;gt;Đặt hàng&amp;#34;]
+M2 --&amp;gt; M3[&amp;#34;Phiên bản 3&amp;lt;br/&amp;gt;Thanh toán&amp;#34;]
+end
+&lt;/pre&gt;
+&lt;p&gt;Trong ví dụ chia theo giá trị, khách hàng mua được hàng ở phiên bản 1 và nhóm có thể quan sát một luồng mua hàng ngay từ lần phát hành đó.&lt;/p&gt;
+&lt;h3 id="ưu-tiên-user-story-trong-lát-cắt-phát-hành"&gt;Ưu tiên user story trong lát cắt phát hành
+&lt;/h3&gt;&lt;p&gt;Nhóm cân nhắc giá trị với người dùng, mục tiêu kinh doanh, chi phí, rủi ro và phụ thuộc khi ưu tiên user story. Một user story có giá trị riêng lẻ thấp vẫn có thể là điều kiện để người dùng hoàn thành hành trình.&lt;/p&gt;
+&lt;p&gt;Các kỹ thuật hỗ trợ ưu tiên gồm MoSCoW, so sánh giá trị với công sức (&lt;em&gt;value versus effort&lt;/em&gt;), Weighted Shortest Job First (WSJF) và mô hình Kano.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Cách làm&lt;/th&gt;
+&lt;th&gt;Hệ quả&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Đưa mọi user story vào MVP&lt;/td&gt;
+&lt;td&gt;Nhóm phát hành và kiểm chứng muộn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Chia phiên bản theo từng mô-đun&lt;/td&gt;
+&lt;td&gt;Người dùng có thể thiếu một bước để hoàn thành công việc&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Giữ nguyên bản đồ sau khi phản hồi cho thấy nhu cầu khác&lt;/td&gt;
+&lt;td&gt;Bản đồ không còn phản ánh những gì nhóm biết về người dùng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id="walking-skeleton-mvp-và-mmf"&gt;Walking skeleton, MVP và MMF
+&lt;/h3&gt;&lt;p&gt;Ba khái niệm có thể trùng nhau về phạm vi. Nhóm phân biệt chúng theo mục đích của phần công việc.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Khái niệm&lt;/th&gt;
+&lt;th&gt;Mục đích&lt;/th&gt;
+&lt;th&gt;Ví dụ với ứng dụng mua sắm&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Walking skeleton&lt;/td&gt;
+&lt;td&gt;Kiểm chứng một luồng kỹ thuật tối thiểu xuyên suốt hệ thống&lt;/td&gt;
+&lt;td&gt;Đặt một đơn COD từ đầu đến cuối với dữ liệu mẫu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Minimum viable product (MVP)&lt;/td&gt;
+&lt;td&gt;Kiểm chứng giả thuyết sản phẩm&lt;/td&gt;
+&lt;td&gt;Phát hành một luồng đặt hàng cơ bản để quan sát hành vi mua hàng thực tế&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Minimum marketable feature (MMF)&lt;/td&gt;
+&lt;td&gt;Cung cấp một phần chức năng có giá trị thị trường&lt;/td&gt;
+&lt;td&gt;Lưu địa chỉ giao hàng để khách mua lại đỡ phải nhập thông tin&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Ví dụ, walking skeleton có thể đủ để nhóm kiểm chứng kiến trúc và khả năng tích hợp trước khi luồng mua hàng sẵn sàng cho khách hàng sử dụng.&lt;/p&gt;
+&lt;h3 id="kế-hoạch-kiểm-chứng"&gt;Kế hoạch kiểm chứng
+&lt;/h3&gt;&lt;p&gt;Kế hoạch kiểm chứng (&lt;em&gt;learning strategy&lt;/em&gt;) xác định giả thuyết cần kiểm chứng và cách thu thập bằng chứng. Trong ví dụ mua sắm, nhóm giả định khách hàng bỏ giỏ hàng vì quy trình thanh toán phức tạp. Nhóm có thể dùng bản mẫu (&lt;em&gt;prototype&lt;/em&gt;) để quan sát thao tác và thu thập phản hồi, hoặc dùng MVP để đo hành vi mua hàng thực tế.&lt;/p&gt;
+&lt;p&gt;Các chỉ số và phản hồi có thể theo dõi với MVP gồm tỷ lệ hoàn tất đơn hàng, thời gian thanh toán, tỷ lệ bỏ giỏ hàng và phản hồi của khách hàng. Theo chu trình Build–Measure–Learn, nhóm xây dựng MVP, thu thập dữ liệu rồi đánh giá lại giả thuyết để điều chỉnh sản phẩm.&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+H[&amp;#34;Giả thuyết&amp;lt;br/&amp;gt;Thanh toán phức tạp khiến khách bỏ giỏ&amp;#34;] --&amp;gt; B[&amp;#34;Xây dựng&amp;lt;br/&amp;gt;MVP&amp;#34;]
+B --&amp;gt; M[&amp;#34;Đo lường&amp;lt;br/&amp;gt;Tỷ lệ bỏ giỏ và thời gian thanh toán&amp;#34;]
+M --&amp;gt; L[&amp;#34;Học hỏi&amp;lt;br/&amp;gt;Giữ, sửa hoặc bỏ giả thuyết&amp;#34;]
+L --&amp;gt; H
+&lt;/pre&gt;
+&lt;h3 id="kế-hoạch-triển-khai"&gt;Kế hoạch triển khai
+&lt;/h3&gt;&lt;p&gt;Kế hoạch triển khai (&lt;em&gt;development strategy&lt;/em&gt;) xác định thứ tự xây dựng trong một lát cắt phát hành. Nhóm cân nhắc phụ thuộc giữa các user story và thử sớm những phần có rủi ro kỹ thuật. Việc tích hợp một luồng cơ bản từ đầu giúp nhóm phát hiện vấn đề trước khi hoàn thiện từng chức năng.&lt;/p&gt;
+&lt;p&gt;Jeff Patton dùng ba giai đoạn của một ván cờ để mô tả cách triển khai này.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Giai đoạn&lt;/th&gt;
+&lt;th&gt;Trọng tâm&lt;/th&gt;
+&lt;th&gt;Ví dụ với phiên bản 1&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Khai cuộc (&lt;em&gt;opening game&lt;/em&gt;)&lt;/td&gt;
+&lt;td&gt;Dựng luồng tối thiểu và xử lý sớm rủi ro&lt;/td&gt;
+&lt;td&gt;Đặt một đơn COD với dữ liệu mẫu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Trung cuộc (&lt;em&gt;midgame&lt;/em&gt;)&lt;/td&gt;
+&lt;td&gt;Bổ sung chức năng, biến thể và quy tắc còn thiếu&lt;/td&gt;
+&lt;td&gt;Kiểm tra tồn kho và xử lý địa chỉ không hợp lệ&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Tàn cuộc (&lt;em&gt;endgame&lt;/em&gt;)&lt;/td&gt;
+&lt;td&gt;Hoàn thiện trải nghiệm, hiệu năng và chất lượng&lt;/td&gt;
+&lt;td&gt;Tối ưu thao tác trên điện thoại và cải thiện thông báo lỗi&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="kết-luận"&gt;Kết luận
+&lt;/h2&gt;&lt;p&gt;Khi chốt phạm vi phát hành, nhóm có thể dùng User Story Map để xác định người dùng sẽ làm được việc gì với phiên bản đó. Trong ví dụ mua sắm, phiên bản đầu tiên cho phép khách hàng tìm sản phẩm, đặt đơn, trả tiền khi nhận hàng và theo dõi đơn hàng.&lt;/p&gt;
+&lt;h2 id="tài-liệu-tham-khảo"&gt;Tài liệu tham khảo
+&lt;/h2&gt;&lt;ol&gt;
+&lt;li&gt;Jeff Patton. &lt;em&gt;User Story Mapping: Discover the Whole Story, Build the Right Product&lt;/em&gt;. 2014.&lt;/li&gt;
+&lt;li&gt;Gojko Adzic. &lt;em&gt;Impact Mapping: Making a Big Impact with Software Products and Projects&lt;/em&gt;. 2012.&lt;/li&gt;
+&lt;li&gt;Eric Ries. &lt;em&gt;The Lean Startup&lt;/em&gt;. 2011.&lt;/li&gt;
+&lt;li&gt;Clayton Christensen và cộng sự. &lt;em&gt;Competing Against Luck&lt;/em&gt;. 2016.&lt;/li&gt;
+&lt;li&gt;Ken Schwaber và Jeff Sutherland. &lt;em&gt;The Scrum Guide&lt;/em&gt;. 2020.&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>User Story vs Use Case: Choosing the Right Technique as a Product Owner</title><link>https://phongthien99.github.io/posts/user-story-vs-use-case-product-owner/</link><pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate><guid>https://phongthien99.github.io/posts/user-story-vs-use-case-product-owner/</guid><description>&lt;h1 id="user-story-vs-use-case-choosing-the-right-technique-as-a-product-owner"&gt;User Story vs Use Case: Choosing the Right Technique as a Product Owner
+&lt;/h1&gt;&lt;blockquote&gt;
+&lt;p&gt;Làm thế nào để bàn giao giá trị sớm mà vẫn hiểu đủ nghiệp vụ?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="1-đặt-vấn-đề"&gt;1. Đặt vấn đề
+&lt;/h2&gt;&lt;p&gt;Trong Scrum, Product Owner (PO) chịu trách nhiệm tối đa hóa giá trị sản phẩm từ công việc của Scrum Team. Một phần của trách nhiệm này là quản lý Product Backlog hiệu quả: xây dựng và truyền đạt Product Goal, tạo và sắp xếp các Product Backlog Item.&lt;/p&gt;
+&lt;p&gt;Tuy nhiên, một nhu cầu có giá trị chưa chắc đã là một yêu cầu đủ rõ để phát triển. Chẳng hạn, khi khách hàng muốn quản trị viên khóa được tài khoản, PO cần biết chức năng đó giải quyết vấn đề gì, còn Team phát triển (tương ứng với Developers trong Scrum, gồm tất cả những người tham gia tạo ra sản phẩm như BA, Dev, Designer, Tester…) cần biết tài khoản đang đăng nhập sẽ được xử lý ra sao.&lt;/p&gt;
+&lt;p&gt;Nếu phạm vi phát hành bỏ sót hành vi thiết yếu, sản phẩm không đạt mục tiêu dù chức năng đã được triển khai. Ngược lại, phân tích quá nhiều tình huống chưa cần thiết làm tăng chi phí và trì hoãn phản hồi từ khách hàng.&lt;/p&gt;
+&lt;p&gt;Vậy PO nên sử dụng User Story, Use Case hay kết hợp cả hai? Bài viết xem xét câu hỏi này dựa trên BABOK v3 và một bài toán quản lý tài khoản giả định.&lt;/p&gt;
+&lt;h2 id="2-giải-pháp-và-cơ-sở-lý-thuyết"&gt;2. Giải pháp và cơ sở lý thuyết
+&lt;/h2&gt;&lt;h3 id="21-user-story-là-gì"&gt;2.1. User Story là gì?
+&lt;/h3&gt;&lt;p&gt;BABOK v3, mục 10.48, trình bày User Story như một kỹ thuật biểu diễn ngắn gọn nhu cầu hoặc chức năng có giá trị đối với stakeholder. User Story hỗ trợ trao đổi và làm rõ yêu cầu.&lt;/p&gt;
+&lt;p&gt;Một cấu trúc phổ biến là:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;As a [Role], I want [Goal], so that [Value].&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Ví dụ: Là quản trị viên, tôi muốn khóa tài khoản để chặn truy cập của người dùng không còn quyền sử dụng ứng dụng.&lt;/p&gt;
+&lt;p&gt;User Story thường được giải thích qua mô hình 3C:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Thành phần&lt;/th&gt;
+&lt;th&gt;Ý nghĩa&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Card&lt;/td&gt;
+&lt;td&gt;Ghi nhận nhu cầu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Conversation&lt;/td&gt;
+&lt;td&gt;Trao đổi để làm rõ nhu cầu và hành vi&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Confirmation&lt;/td&gt;
+&lt;td&gt;Xác định điều kiện chấp nhận&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Một câu theo mẫu không đại diện cho toàn bộ User Story. Conversation và Confirmation hoàn toàn đủ sức làm rõ cả những hành vi phức tạp.&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+C1[&amp;#34;📝 Card&amp;lt;br/&amp;gt;Ghi nhận nhu cầu&amp;lt;br/&amp;gt;&amp;lt;i&amp;gt;As a / I want / so that&amp;lt;/i&amp;gt;&amp;#34;]
+C2[&amp;#34;💬 Conversation&amp;lt;br/&amp;gt;PO và Team phát triển&amp;lt;br/&amp;gt;làm rõ hành vi&amp;#34;]
+C3[&amp;#34;✅ Confirmation&amp;lt;br/&amp;gt;Acceptance Criteria&amp;#34;]
+C1 --&amp;gt; C2 --&amp;gt; C3
+C3 -. &amp;#34;phát hiện tình huống mới&amp;#34; .-&amp;gt; C2
+&lt;/pre&gt;
+&lt;h3 id="22-use-case-và-scenario-là-gì"&gt;2.2. Use Case và Scenario là gì?
+&lt;/h3&gt;&lt;p&gt;BABOK v3, mục 10.47, trình bày Use Case và Scenario như kỹ thuật mô tả tương tác giữa Actor và giải pháp nhằm đạt một mục tiêu.&lt;/p&gt;
+&lt;p&gt;Use Case tập hợp các luồng tương tác liên quan đến mục tiêu đó. Scenario biểu diễn một đường đi cụ thể qua các tương tác, chẳng hạn khóa tài khoản thành công hoặc từ chối yêu cầu do thiếu quyền.&lt;/p&gt;
+&lt;p&gt;Một Use Case thường mô tả Actor, mục tiêu, điều kiện trước khi thực hiện, sự kiện kích hoạt, luồng chính, luồng thay thế, luồng ngoại lệ và điều kiện kết thúc. Đây là cấu trúc minh họa, không phải mẫu bắt buộc cho mọi Use Case.&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+flowchart TB
+UC([&amp;#34;🎯 Use Case&amp;lt;br/&amp;gt;Actor + Mục tiêu&amp;#34;])
+UC --&amp;gt; PRE[&amp;#34;Điều kiện trước&amp;lt;br/&amp;gt;Sự kiện kích hoạt&amp;#34;]
+PRE --&amp;gt; MAIN[&amp;#34;Luồng chính&amp;#34;]
+MAIN --&amp;gt; ALT[&amp;#34;Luồng thay thế&amp;#34;]
+MAIN --&amp;gt; EXC[&amp;#34;Luồng ngoại lệ&amp;#34;]
+MAIN --&amp;gt; POST[&amp;#34;Điều kiện kết thúc&amp;#34;]
+ALT --&amp;gt; POST
+EXC --&amp;gt; POST
+subgraph SC[&amp;#34;Scenario = một đường đi cụ thể&amp;#34;]
+S1[&amp;#34;Khóa thành công&amp;#34;]
+S2[&amp;#34;Từ chối do thiếu quyền&amp;#34;]
+end
+MAIN -.-&amp;gt; S1
+EXC -.-&amp;gt; S2
+&lt;/pre&gt;
+&lt;h3 id="23-điểm-tương-đồng-và-khác-biệt"&gt;2.3. Điểm tương đồng và khác biệt
+&lt;/h3&gt;&lt;p&gt;BABOK v3 xem cả hai là kỹ thuật phân tích nghiệp vụ. Cả hai đều hỗ trợ nhiệm vụ Specify and Model Requirements and Designs (mục 7.1).&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tiêu chí&lt;/th&gt;
+&lt;th&gt;User Story&lt;/th&gt;
+&lt;th&gt;Use Case&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Trọng tâm&lt;/td&gt;
+&lt;td&gt;Nhu cầu và giá trị&lt;/td&gt;
+&lt;td&gt;Mục tiêu và tương tác&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Cách tổ chức&lt;/td&gt;
+&lt;td&gt;Các nhu cầu có thể trao đổi và ưu tiên&lt;/td&gt;
+&lt;td&gt;Các luồng hướng đến mục tiêu Actor&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Thông tin cho PO&lt;/td&gt;
+&lt;td&gt;Giá trị và phạm vi bàn giao&lt;/td&gt;
+&lt;td&gt;Hành vi và rủi ro trong phạm vi&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Phân rã&lt;/td&gt;
+&lt;td&gt;Tách theo workflow, quy tắc, dữ liệu hoặc mức độ phức tạp&lt;/td&gt;
+&lt;td&gt;Tách thành Use-Case Slice gồm một hoặc nhiều luồng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Kiểm chứng&lt;/td&gt;
+&lt;td&gt;Confirmation, Acceptance Criteria&lt;/td&gt;
+&lt;td&gt;Scenario, điều kiện kết thúc, kiểm thử&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Có thể gọi hai trọng tâm này là Value-oriented và Interaction-oriented. Cả hai kỹ thuật đều biểu diễn được mục tiêu người dùng và đều hỗ trợ phát triển incremental.&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+subgraph VO[&amp;#34;Value-oriented: User Story&amp;#34;]
+direction TB
+V1[&amp;#34;Nhu cầu&amp;#34;] --&amp;gt; V2[&amp;#34;Giá trị&amp;#34;] --&amp;gt; V3[&amp;#34;Ưu tiên trong Backlog&amp;#34;]
+end
+subgraph IO[&amp;#34;Interaction-oriented: Use Case&amp;#34;]
+direction TB
+I1[&amp;#34;Actor + Mục tiêu&amp;#34;] --&amp;gt; I2[&amp;#34;Luồng tương tác&amp;#34;] --&amp;gt; I3[&amp;#34;Ngoại lệ và rủi ro&amp;#34;]
+end
+VO &amp;lt;--&amp;gt;|&amp;#34;bổ trợ khi cần&amp;#34;| IO
+&lt;/pre&gt;
+&lt;h3 id="24-giả-thuyết-về-khả-năng-bổ-trợ"&gt;2.4. Giả thuyết về khả năng bổ trợ
+&lt;/h3&gt;&lt;p&gt;Nếu Team phát triển đã hiểu thống nhất hành vi, User Story và Acceptance Criteria (AC) là đủ. Nếu cần phân tích nhiều tương tác hoặc ngoại lệ, Use Case giúp tổ chức thông tin rõ hơn.&lt;/p&gt;
+&lt;p&gt;Giả thuyết của bài viết là: khi PO vừa cần ưu tiên nhiều phần giá trị, vừa cần hiểu hành vi dùng chung giữa các phần đó, việc kết hợp hai kỹ thuật có thể cải thiện quyết định về phạm vi và giảm chi phí làm lại.&lt;/p&gt;
+&lt;p&gt;Giả thuyết này không mặc định phương án kết hợp tốt hơn. Lợi ích phụ thuộc vào thông tin bổ sung và chi phí duy trì thông tin đó.&lt;/p&gt;
+&lt;p&gt;Scrum không bắt buộc sử dụng User Story hay Use Case để biểu diễn Product Backlog Item.&lt;/p&gt;
+&lt;h2 id="3-thử-nghiệm"&gt;3. Thử nghiệm
+&lt;/h2&gt;&lt;h3 id="31-bài-toán-và-điều-kiện-so-sánh"&gt;3.1. Bài toán và điều kiện so sánh
+&lt;/h3&gt;&lt;p&gt;Giả sử tôi là PO của một ứng dụng quản lý công việc trực tuyến. Tôi muốn quản trị viên tự quản lý được tài khoản mà không cần liên hệ đội hỗ trợ.&lt;/p&gt;
+&lt;p&gt;Phạm vi thử nghiệm gồm xem danh sách, tạo tài khoản, khóa và mở khóa tài khoản. Các chức năng nâng cao như tạo tài khoản hàng loạt nằm ngoài phạm vi.&lt;/p&gt;
+&lt;p&gt;Ba phương án sử dụng cùng các quy tắc giả định:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;ID&lt;/th&gt;
+&lt;th&gt;Quy tắc nghiệp vụ&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;BR-01&lt;/td&gt;
+&lt;td&gt;Chỉ người có quyền quản lý tài khoản được khóa hoặc mở khóa tài khoản.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;BR-02&lt;/td&gt;
+&lt;td&gt;Tài khoản bị khóa không được truy cập ứng dụng, kể cả khi đang đăng nhập.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;BR-03&lt;/td&gt;
+&lt;td&gt;Mở khóa tài khoản không tự động cấp thêm quyền.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;BR-04&lt;/td&gt;
+&lt;td&gt;Quản trị viên không được tự khóa tài khoản của mình.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Đây là quy tắc của ví dụ giả định, không phải chính sách của một sản phẩm thực tế. Ba phương án đều phải đáp ứng chúng.&lt;/p&gt;
+&lt;p&gt;Ở cả ba phương án, PO và Team phát triển cùng làm rõ yêu cầu; PO chịu trách nhiệm sắp xếp thứ tự trong Product Backlog. Điểm khác nhau duy nhất là cách biểu diễn thông tin.&lt;/p&gt;
+&lt;h3 id="32-phương-án-a-user-story-và-acceptance-criteria"&gt;3.2. Phương án A: User Story và Acceptance Criteria
+&lt;/h3&gt;&lt;p&gt;Product Backlog được tổ chức theo nhu cầu:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;ID&lt;/th&gt;
+&lt;th&gt;User Story rút gọn&lt;/th&gt;
+&lt;th&gt;Giá trị&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;US-01&lt;/td&gt;
+&lt;td&gt;Xem danh sách tài khoản&lt;/td&gt;
+&lt;td&gt;Nắm được thông tin tài khoản&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;US-02&lt;/td&gt;
+&lt;td&gt;Tạo tài khoản&lt;/td&gt;
+&lt;td&gt;Cho phép người dùng mới tham gia&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;US-03&lt;/td&gt;
+&lt;td&gt;Khóa tài khoản&lt;/td&gt;
+&lt;td&gt;Ngăn truy cập không còn được phép&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;US-04&lt;/td&gt;
+&lt;td&gt;Mở khóa tài khoản&lt;/td&gt;
+&lt;td&gt;Khôi phục khả năng sử dụng&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Đối với US-03, PO và Team phát triển thống nhất các AC:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;ID&lt;/th&gt;
+&lt;th&gt;Điều kiện chấp nhận&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-01&lt;/td&gt;
+&lt;td&gt;Khi người có quyền khóa một tài khoản đang hoạt động không phải của mình, tài khoản chuyển sang trạng thái khóa.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-02&lt;/td&gt;
+&lt;td&gt;Tài khoản bị khóa không thể đăng nhập.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-03&lt;/td&gt;
+&lt;td&gt;Người dùng đang đăng nhập không thể tiếp tục truy cập sau khi tài khoản bị khóa.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-04&lt;/td&gt;
+&lt;td&gt;Hệ thống từ chối yêu cầu của người không đủ quyền.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-05&lt;/td&gt;
+&lt;td&gt;Hệ thống từ chối yêu cầu tự khóa tài khoản.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-06&lt;/td&gt;
+&lt;td&gt;Hệ thống không báo thành công nếu thao tác chưa hoàn tất.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-07&lt;/td&gt;
+&lt;td&gt;Hệ thống thông báo trạng thái hiện tại nếu tài khoản đã bị khóa.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;US-04 có các AC tương ứng: kiểm tra quyền, chuyển tài khoản bị khóa sang hoạt động, cho phép đăng nhập theo quyền hiện tại, thông báo nếu tài khoản đã hoạt động và không báo thành công khi thao tác chưa hoàn tất.&lt;/p&gt;
+&lt;p&gt;Phương án này cung cấp đủ các kết quả nghiệp vụ đã xác định, và PO ưu tiên được từng User Story. Khi cần hiểu toàn bộ vòng đời tài khoản, Team phát triển phải tự liên kết thông tin giữa US-03, US-04 và các quy tắc dùng chung.&lt;/p&gt;
+&lt;h3 id="33-phương-án-b-use-case-và-use-case-slice"&gt;3.3. Phương án B: Use Case và Use-Case Slice
+&lt;/h3&gt;&lt;p&gt;Cùng phạm vi được tổ chức thành bốn Use Case: xem danh sách, tạo tài khoản, khóa tài khoản và mở khóa tài khoản.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;UC-03 — Khóa tài khoản&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Actor: Quản trị viên.&lt;/li&gt;
+&lt;li&gt;Điều kiện trước: Quản trị viên đã đăng nhập; tài khoản cần khóa tồn tại.&lt;/li&gt;
+&lt;li&gt;Mục tiêu: Ngăn tài khoản tiếp tục truy cập ứng dụng.&lt;/li&gt;
+&lt;li&gt;Điều kiện kết thúc thành công: Tài khoản ở trạng thái khóa, không thể đăng nhập và không còn phiên truy cập nào đang hoạt động.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Luồng chính:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Quản trị viên lựa chọn tài khoản và yêu cầu khóa.&lt;/li&gt;
+&lt;li&gt;Hệ thống kiểm tra quyền của quản trị viên, kiểm tra tài khoản được chọn không phải của chính quản trị viên và đang ở trạng thái hoạt động.&lt;/li&gt;
+&lt;li&gt;Quản trị viên xác nhận thao tác.&lt;/li&gt;
+&lt;li&gt;Hệ thống chuyển tài khoản sang trạng thái khóa và chặn các lần đăng nhập mới.&lt;/li&gt;
+&lt;li&gt;Hệ thống thông báo kết quả.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Luồng&lt;/th&gt;
+&lt;th&gt;Tình huống&lt;/th&gt;
+&lt;th&gt;Kết quả&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;AF-01&lt;/td&gt;
+&lt;td&gt;Tài khoản đã bị khóa (bước 2)&lt;/td&gt;
+&lt;td&gt;Thông báo trạng thái hiện tại, kết thúc&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AF-02&lt;/td&gt;
+&lt;td&gt;Tài khoản đang có phiên đăng nhập (sau bước 4)&lt;/td&gt;
+&lt;td&gt;Hệ thống chấm dứt mọi phiên đang hoạt động trước khi thông báo kết quả&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;EF-01&lt;/td&gt;
+&lt;td&gt;Không đủ quyền (bước 2)&lt;/td&gt;
+&lt;td&gt;Từ chối yêu cầu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;EF-02&lt;/td&gt;
+&lt;td&gt;Quản trị viên tự khóa (bước 2)&lt;/td&gt;
+&lt;td&gt;Từ chối yêu cầu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;EF-03&lt;/td&gt;
+&lt;td&gt;Thao tác gặp lỗi (bước 4)&lt;/td&gt;
+&lt;td&gt;Không báo thành công khi chưa hoàn tất&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;UC-04 — Mở khóa tài khoản&lt;/strong&gt; có cùng Actor và điều kiện trước. Hệ thống kiểm tra quyền, kiểm tra trạng thái, tiếp nhận xác nhận, mở khóa và thông báo kết quả. Tài khoản đăng nhập được theo quyền hiện tại, không được cấp thêm quyền (BR-03). Các luồng thay thế và ngoại lệ xử lý tài khoản đã hoạt động, thiếu quyền và thao tác chưa hoàn tất.&lt;/p&gt;
+&lt;p&gt;Use-Case 2.0 dùng Slice để chia một Use Case thành các phần có thể phát triển và kiểm thử độc lập. Một Slice gồm một hoặc nhiều luồng, kèm điều kiện kiểm thử tương ứng. Với UC-03, có thể cắt như sau:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Slice&lt;/th&gt;
+&lt;th&gt;Luồng&lt;/th&gt;
+&lt;th&gt;Kết quả bàn giao&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;UC-03/S1&lt;/td&gt;
+&lt;td&gt;Luồng chính, EF-01, EF-02, EF-03&lt;/td&gt;
+&lt;td&gt;Khóa tài khoản, chặn đăng nhập mới, kiểm tra quyền và xử lý lỗi&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;UC-03/S2&lt;/td&gt;
+&lt;td&gt;AF-02&lt;/td&gt;
+&lt;td&gt;Chấm dứt phiên đang hoạt động khi tài khoản bị khóa&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;UC-03/S3&lt;/td&gt;
+&lt;td&gt;AF-01&lt;/td&gt;
+&lt;td&gt;Thông báo rõ khi tài khoản đã bị khóa&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Việc cắt Slice làm lộ ra một câu hỏi mà danh sách bốn chức năng không cho thấy: S1 tự nó đã chạy được và kiểm thử được, nhưng chưa đáp ứng BR-02, vì người đang đăng nhập vẫn tiếp tục dùng ứng dụng. Mục 3.7 sử dụng chính điểm này để ra quyết định phạm vi.&lt;/p&gt;
+&lt;p&gt;Phương án này không yêu cầu hoàn thành toàn bộ mô hình trước khi bàn giao. PO quản lý thứ tự phát triển và giá trị thông qua các Slice.&lt;/p&gt;
+&lt;p&gt;Sơ đồ dưới đây minh họa UC-03 cùng các luồng và cách chúng được gom thành Slice:&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+flowchart TB
+START([&amp;#34;Quản trị viên yêu cầu khóa&amp;#34;]) --&amp;gt; CHK{&amp;#34;Bước 2:&amp;lt;br/&amp;gt;Kiểm tra&amp;#34;}
+CHK -- &amp;#34;Không đủ quyền&amp;#34; --&amp;gt; EF1[&amp;#34;EF-01: Từ chối&amp;#34;]
+CHK -- &amp;#34;Tự khóa mình&amp;#34; --&amp;gt; EF2[&amp;#34;EF-02: Từ chối&amp;#34;]
+CHK -- &amp;#34;Đã bị khóa&amp;#34; --&amp;gt; AF1[&amp;#34;AF-01: Thông báo&amp;lt;br/&amp;gt;trạng thái hiện tại&amp;#34;]
+CHK -- &amp;#34;Hợp lệ&amp;#34; --&amp;gt; CONF[&amp;#34;Bước 3: Xác nhận&amp;#34;]
+CONF --&amp;gt; LOCK{&amp;#34;Bước 4:&amp;lt;br/&amp;gt;Khóa tài khoản&amp;#34;}
+LOCK -- &amp;#34;Lỗi&amp;#34; --&amp;gt; EF3[&amp;#34;EF-03: Không báo&amp;lt;br/&amp;gt;thành công&amp;#34;]
+LOCK -- &amp;#34;Thành công&amp;#34; --&amp;gt; SES{&amp;#34;Có phiên&amp;lt;br/&amp;gt;đang hoạt động?&amp;#34;}
+SES -- &amp;#34;Có&amp;#34; --&amp;gt; AF2[&amp;#34;AF-02: Chấm dứt&amp;lt;br/&amp;gt;mọi phiên&amp;#34;]
+SES -- &amp;#34;Không&amp;#34; --&amp;gt; DONE([&amp;#34;Bước 5: Thông báo kết quả&amp;#34;])
+AF2 --&amp;gt; DONE
+classDef s1 fill:#dbeafe,stroke:#2563eb
+classDef s2 fill:#fee2e2,stroke:#dc2626
+classDef s3 fill:#fef9c3,stroke:#ca8a04
+class START,CHK,EF1,EF2,CONF,LOCK,EF3,DONE s1
+class SES,AF2 s2
+class AF1 s3
+&lt;/pre&gt;
+&lt;p&gt;&lt;small&gt;🔵 UC-03/S1 · 🔴 UC-03/S2 · 🟡 UC-03/S3&lt;/small&gt;&lt;/p&gt;
+&lt;h3 id="34-phương-án-c-kết-hợp-user-story-và-use-case"&gt;3.4. Phương án C: Kết hợp User Story và Use Case
+&lt;/h3&gt;&lt;p&gt;PO giữ User Story làm đơn vị quản lý nhu cầu trong Product Backlog. Use Case chỉ được dùng cho các nghiệp vụ cần mô hình tương tác rõ ràng, đồng thời tham chiếu các quy tắc dùng chung.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;User Story&lt;/th&gt;
+&lt;th&gt;Mô hình hành vi&lt;/th&gt;
+&lt;th&gt;Phạm vi&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;US-01 — Xem danh sách&lt;/td&gt;
+&lt;td&gt;AC&lt;/td&gt;
+&lt;td&gt;Thông tin tài khoản và quyền xem&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;US-02 — Tạo tài khoản&lt;/td&gt;
+&lt;td&gt;AC&lt;/td&gt;
+&lt;td&gt;Tạo thành công, dữ liệu không hợp lệ, tài khoản trùng, thiếu quyền và lỗi&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;US-03 — Khóa tài khoản&lt;/td&gt;
+&lt;td&gt;UC-03 + AC&lt;/td&gt;
+&lt;td&gt;Luồng chính và toàn bộ ngoại lệ liên quan&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;US-04 — Mở khóa tài khoản&lt;/td&gt;
+&lt;td&gt;UC-04 + AC&lt;/td&gt;
+&lt;td&gt;Khôi phục truy cập theo quyền hiện tại&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Ví dụ truy vết trong US-03:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;AC&lt;/th&gt;
+&lt;th&gt;Tham chiếu&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-01&lt;/td&gt;
+&lt;td&gt;UC-03, luồng chính; BR-01, BR-04&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-02&lt;/td&gt;
+&lt;td&gt;UC-03, luồng chính bước 4; BR-02&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-03&lt;/td&gt;
+&lt;td&gt;UC-03, AF-02; BR-02&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-04&lt;/td&gt;
+&lt;td&gt;UC-03, EF-01; BR-01&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-05&lt;/td&gt;
+&lt;td&gt;UC-03, EF-02; BR-04&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-06&lt;/td&gt;
+&lt;td&gt;UC-03, EF-03&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;AC-07&lt;/td&gt;
+&lt;td&gt;UC-03, AF-01&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Nếu cần tách US-03 thành các User Story nhỏ hơn, đường cắt có thể đi theo các Slice ở mục 3.3.&lt;/p&gt;
+&lt;p&gt;Phương án kết hợp không bổ sung quy tắc nghiệp vụ mới so với hai phương án trước. Điểm khác biệt là cách tổ chức và truy vết thông tin: AC tham chiếu quy tắc hoặc luồng thay vì sao chép toàn bộ nội dung.&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+US[&amp;#34;📋 US-03&amp;lt;br/&amp;gt;Khóa tài khoản&amp;#34;]
+subgraph ACS[&amp;#34;Acceptance Criteria&amp;#34;]
+AC1[&amp;#34;AC-01&amp;#34;]
+AC3[&amp;#34;AC-03&amp;#34;]
+AC4[&amp;#34;AC-04&amp;#34;]
+AC5[&amp;#34;AC-05&amp;#34;]
+end
+subgraph UCF[&amp;#34;UC-03&amp;#34;]
+MF[&amp;#34;Luồng chính&amp;#34;]
+AF2[&amp;#34;AF-02&amp;#34;]
+EF1[&amp;#34;EF-01&amp;#34;]
+EF2[&amp;#34;EF-02&amp;#34;]
+end
+subgraph BRS[&amp;#34;Quy tắc nghiệp vụ&amp;#34;]
+BR1[&amp;#34;BR-01&amp;#34;]
+BR2[&amp;#34;BR-02&amp;#34;]
+BR4[&amp;#34;BR-04&amp;#34;]
+end
+US --&amp;gt; AC1 &amp;amp; AC3 &amp;amp; AC4 &amp;amp; AC5
+AC1 --&amp;gt; MF
+AC3 --&amp;gt; AF2
+AC4 --&amp;gt; EF1
+AC5 --&amp;gt; EF2
+MF --&amp;gt; BR1 &amp;amp; BR4
+AF2 --&amp;gt; BR2
+EF1 --&amp;gt; BR1
+EF2 --&amp;gt; BR4
+&lt;/pre&gt;
+&lt;h3 id="35-đánh-giá-ba-phương-án"&gt;3.5. Đánh giá ba phương án
+&lt;/h3&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Tiêu chí&lt;/th&gt;
+&lt;th&gt;A: US + AC&lt;/th&gt;
+&lt;th&gt;B: UC + Slice&lt;/th&gt;
+&lt;th&gt;C: Kết hợp&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Biểu diễn giá trị&lt;/td&gt;
+&lt;td&gt;Trực tiếp qua US&lt;/td&gt;
+&lt;td&gt;Qua mục tiêu Actor và Slice&lt;/td&gt;
+&lt;td&gt;Trực tiếp qua US&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Bao phủ hành vi đã xác định&lt;/td&gt;
+&lt;td&gt;Đủ&lt;/td&gt;
+&lt;td&gt;Đủ&lt;/td&gt;
+&lt;td&gt;Đủ&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Ưu tiên bàn giao&lt;/td&gt;
+&lt;td&gt;Theo US&lt;/td&gt;
+&lt;td&gt;Theo Slice&lt;/td&gt;
+&lt;td&gt;Theo US&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Xem tổng thể tương tác&lt;/td&gt;
+&lt;td&gt;Cần liên kết AC&lt;/td&gt;
+&lt;td&gt;Qua Use Case&lt;/td&gt;
+&lt;td&gt;Qua Use Case&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Truy vết nhu cầu đến hành vi&lt;/td&gt;
+&lt;td&gt;Qua AC và quy tắc&lt;/td&gt;
+&lt;td&gt;Qua Slice và luồng&lt;/td&gt;
+&lt;td&gt;Qua US, UC và AC&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Gợi ý câu hỏi về tình huống thay thế&lt;/td&gt;
+&lt;td&gt;Phụ thuộc chất lượng Conversation&lt;/td&gt;
+&lt;td&gt;Có cấu trúc luồng thay thế và ngoại lệ&lt;/td&gt;
+&lt;td&gt;Có cấu trúc luồng thay thế và ngoại lệ&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Chi phí duy trì&lt;/td&gt;
+&lt;td&gt;Phụ thuộc số US và AC&lt;/td&gt;
+&lt;td&gt;Phụ thuộc số UC và Slice&lt;/td&gt;
+&lt;td&gt;Thêm chi phí liên kết hai mô hình&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Vì ba phương án được xây dựng từ cùng một bộ quy tắc, kết quả cuối cùng của chúng giống nhau: cả ba đều bao phủ đủ hành vi và đều hỗ trợ Agile. Bảng này vì thế không cho thấy phương án nào tốt hơn. Khác biệt thực sự nằm ở quá trình đi đến kết quả đó, được minh họa ở mục 3.6.&lt;/p&gt;
+&lt;p&gt;Phương án C có lợi thế khi cần đồng thời quản lý Backlog theo User Story và phân tích tương tác tập trung. Nếu Use-Case Slice đã đáp ứng nhu cầu quản lý giá trị, bổ sung User Story là không cần thiết.&lt;/p&gt;
+&lt;h3 id="36-khác-biệt-trong-quá-trình-làm-rõ-yêu-cầu"&gt;3.6. Khác biệt trong quá trình làm rõ yêu cầu
+&lt;/h3&gt;&lt;p&gt;Giả sử ở buổi trao đổi đầu tiên, US-03 chỉ có AC-01, AC-02 và AC-04. Mỗi AC đều đúng, và kiểm thử đều đạt: tài khoản bị khóa không đăng nhập được. Nhưng người dùng đang đăng nhập vẫn tiếp tục làm việc cho đến khi phiên hết hạn, tức là vi phạm BR-02.&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+sequenceDiagram
+actor U as 👤 Người dùng
+actor A as 🛡 Quản trị viên
+participant S as 🖥 Hệ thống
+U-&amp;gt;&amp;gt;S: Đăng nhập
+S--&amp;gt;&amp;gt;U: Phiên hợp lệ
+A-&amp;gt;&amp;gt;S: Khóa tài khoản của U
+S--&amp;gt;&amp;gt;A: ✅ Khóa thành công (AC-01)
+U-&amp;gt;&amp;gt;S: Tiếp tục thao tác bằng phiên cũ
+rect rgba(220, 38, 38, 0.1)
+S--&amp;gt;&amp;gt;U: ❌ Vẫn cho phép, vi phạm BR-02
+end
+Note over U,S: Thiếu AC-03 / AF-02:&amp;lt;br/&amp;gt;chấm dứt phiên khi khóa
+U-&amp;gt;&amp;gt;S: Đăng nhập lại
+S--&amp;gt;&amp;gt;U: ⛔ Từ chối (AC-02)
+&lt;/pre&gt;
+&lt;p&gt;Khi viết UC-03, việc phải liệt kê luồng thay thế buộc nhóm trả lời câu hỏi: &amp;ldquo;Tài khoản đang ở trạng thái nào khi bị khóa?&amp;rdquo; Từ đó xuất hiện AF-02, rồi đến AC-03. Khi cắt Slice, nhóm còn thấy rõ AF-02 là một phần việc riêng, có thể bị hoãn nhầm.&lt;/p&gt;
+&lt;p&gt;Kịch bản ngược lại cũng xảy ra được: một buổi Conversation tốt sẽ đặt ra đúng câu hỏi đó mà không cần Use Case, còn một Use Case viết vội vẫn có thể bỏ sót. Đây là minh họa cơ chế, không phải bằng chứng rằng một kỹ thuật tốt hơn. Điều nó cho thấy là Use Case cung cấp một khung câu hỏi có sẵn, còn User Story dựa nhiều hơn vào kinh nghiệm của người tham gia trao đổi.&lt;/p&gt;
+&lt;h3 id="37-quyết-định-của-product-owner"&gt;3.7. Quyết định của Product Owner
+&lt;/h3&gt;&lt;p&gt;Việc cắt Slice giúp tôi phân biệt chức năng có thể trì hoãn với hành vi thiết yếu của chức năng đã chọn.&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+flowchart LR
+subgraph R1[&amp;#34;🚀 Lần phát hành đầu&amp;#34;]
+direction TB
+L[&amp;#34;Xem danh sách&amp;#34;]
+C[&amp;#34;Tạo tài khoản&amp;#34;]
+subgraph LOCK[&amp;#34;Khóa tài khoản: đi cùng nhau&amp;#34;]
+S1[&amp;#34;UC-03/S1&amp;#34;]
+S2[&amp;#34;UC-03/S2&amp;#34;]
+end
+UN[&amp;#34;Mở khóa tài khoản&amp;#34;]
+end
+subgraph LATER[&amp;#34;⏳ Sau MVP&amp;#34;]
+direction TB
+S3[&amp;#34;UC-03/S3&amp;#34;]
+BULK[&amp;#34;Tạo tài khoản hàng loạt&amp;#34;]
+end
+R1 --&amp;gt; LATER
+&lt;/pre&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Phạm vi&lt;/th&gt;
+&lt;th&gt;Quyết định minh họa&lt;/th&gt;
+&lt;th&gt;Lý do&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Xem danh sách, tạo tài khoản&lt;/td&gt;
+&lt;td&gt;Lần phát hành đầu&lt;/td&gt;
+&lt;td&gt;Nhu cầu quản trị cơ bản&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Khóa tài khoản: UC-03/S1&lt;/td&gt;
+&lt;td&gt;Lần phát hành đầu&lt;/td&gt;
+&lt;td&gt;Kiểm soát vòng đời truy cập&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Chấm dứt phiên đang hoạt động: UC-03/S2&lt;/td&gt;
+&lt;td&gt;Bắt buộc phát hành cùng S1&lt;/td&gt;
+&lt;td&gt;Không có S2 thì chức năng khóa không đạt BR-02&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Thông báo tài khoản đã bị khóa: UC-03/S3&lt;/td&gt;
+&lt;td&gt;Có thể hoãn&lt;/td&gt;
+&lt;td&gt;Hệ thống vẫn đúng nghiệp vụ, chỉ kém thân thiện&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Mở khóa tài khoản&lt;/td&gt;
+&lt;td&gt;Lần phát hành đầu&lt;/td&gt;
+&lt;td&gt;Khắc phục khi khóa nhầm&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Tạo tài khoản hàng loạt&lt;/td&gt;
+&lt;td&gt;Sau MVP&lt;/td&gt;
+&lt;td&gt;Tối ưu công sức quản trị&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Tôi bàn giao quản lý tài khoản cơ bản trước, sau đó mở rộng chức năng quản trị. Chức năng khóa chỉ được vào lần phát hành đầu khi có cả S1 và S2. Nếu S2 chưa kịp hoàn thành, có hai lựa chọn: hoãn cả chức năng khóa và tạm thời để đội hỗ trợ chặn truy cập như hiện nay, hoặc trì hoãn lần phát hành.&lt;/p&gt;
+&lt;p&gt;Quyết định quan trọng không phải là chọn thêm tài liệu, mà là xác định đúng phạm vi giá trị. Một tài khoản đã bị khóa nhưng vẫn truy cập được là ví dụ về chức năng chưa đạt mục tiêu nghiệp vụ.&lt;/p&gt;
+&lt;h3 id="38-kiểm-chứng-giả-thuyết"&gt;3.8. Kiểm chứng giả thuyết
+&lt;/h3&gt;&lt;p&gt;Đây là so sánh mô phỏng, không phải thực nghiệm có đối chứng. Các phương án được xây dựng từ cùng tập quy tắc, và tình huống ở mục 3.6 là giả định, nên không thể dùng kết quả này để chứng minh phương án B hoặc C phát hiện nhiều yêu cầu hơn.&lt;/p&gt;
+&lt;p&gt;Để kiểm chứng trong thực tế, PO có thể so sánh các hạng mục tương đương về độ phức tạp và rủi ro:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Chỉ số&lt;/th&gt;
+&lt;th&gt;Cách đo&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Task Success Rate&lt;/td&gt;
+&lt;td&gt;Tỷ lệ thao tác quản trị đạt kết quả mong muốn&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Requirement-related Defects&lt;/td&gt;
+&lt;td&gt;Số lỗi do thiếu hoặc hiểu sai yêu cầu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Rework Effort&lt;/td&gt;
+&lt;td&gt;Số giờ làm lại do vấn đề yêu cầu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Analysis Effort&lt;/td&gt;
+&lt;td&gt;Số giờ phân tích và duy trì tài liệu&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Lead Time&lt;/td&gt;
+&lt;td&gt;Thời gian từ tiếp nhận đến bàn giao&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Lợi ích về công sức được ước tính bằng số giờ làm lại tiết kiệm được trừ số giờ phân tích và duy trì bổ sung. PO cần xem xét thêm chất lượng, rủi ro và kết quả sản phẩm. Bài viết chưa có dữ liệu để định lượng lợi ích này.&lt;/p&gt;
+&lt;h2 id="4-kết-luận"&gt;4. Kết luận
+&lt;/h2&gt;&lt;p&gt;User Story và Use Case có phần giao nhau nhưng khác nhau về cách tổ chức thông tin. Không có quan hệ một-một bắt buộc giữa hai kỹ thuật.&lt;/p&gt;
+&lt;p&gt;Từ góc nhìn Product Owner, việc lựa chọn dựa trên nhu cầu thông tin:&lt;/p&gt;
+&lt;pre class="mermaid"&gt;
+flowchart TB
+Q1{&amp;#34;Hành vi đã được&amp;lt;br/&amp;gt;hiểu thống nhất?&amp;#34;}
+Q1 -- &amp;#34;Có&amp;#34; --&amp;gt; A[&amp;#34;User Story + AC&amp;#34;]
+Q1 -- &amp;#34;Chưa: nhiều tương tác,&amp;lt;br/&amp;gt;ngoại lệ&amp;#34; --&amp;gt; Q2{&amp;#34;Backlog quản lý&amp;lt;br/&amp;gt;bằng User Story?&amp;#34;}
+Q2 -- &amp;#34;Có&amp;#34; --&amp;gt; C[&amp;#34;Kết hợp US + UC + AC&amp;#34;]
+Q2 -- &amp;#34;Không&amp;#34; --&amp;gt; B[&amp;#34;Use Case + Slice&amp;#34;]
+&lt;/pre&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Nhu cầu&lt;/th&gt;
+&lt;th&gt;Cách tiếp cận phù hợp&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Ưu tiên giá trị, hành vi đã rõ&lt;/td&gt;
+&lt;td&gt;User Story + AC&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Phân tích tương tác và ngoại lệ&lt;/td&gt;
+&lt;td&gt;Use Case; phân rã thành Slice khi cần&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Quản lý giá trị bằng US và cần mô hình hành vi dùng chung&lt;/td&gt;
+&lt;td&gt;Kết hợp US + UC + AC&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Việc kết hợp chỉ có ý nghĩa khi thông tin bổ sung giúp Team phát triển hiểu nghiệp vụ tốt hơn hoặc giúp PO đưa ra quyết định tốt hơn. Với yêu cầu đơn giản, thêm một Use Case chỉ làm tăng chi phí tài liệu.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;User Story giúp tổ chức nhu cầu theo giá trị. Use Case giúp tổ chức hành vi theo mục tiêu. Product Owner lựa chọn cách biểu diễn phù hợp để bàn giao giá trị với chi phí và rủi ro có thể chấp nhận.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="tài-liệu-tham-khảo"&gt;Tài liệu tham khảo
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a class="link" href="https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-47-use-cases-and-scenarios/" target="_blank" rel="noopener"
+&gt;IIBA — BABOK v3, 10.47: Use Cases and Scenarios&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="link" href="https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/10-techniques/10-48-user-stories/" target="_blank" rel="noopener"
+&gt;IIBA — BABOK v3, 10.48: User Stories&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="link" href="https://www.iiba.org/contentassets/8f8f91ae96f94fe5abe56369cdd4bfe8/task-card-specify-and-model-req-and-design.pdf" target="_blank" rel="noopener"
+&gt;IIBA — Specify and Model Requirements and Designs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="link" href="https://www.ivarjacobson.com/files/use-case_2_0_e-book_2023_0.pdf" target="_blank" rel="noopener"
+&gt;Ivar Jacobson International — Use-Case 2.0&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class="link" href="https://scrumguides.org/scrum-guide.html" target="_blank" rel="noopener"
+&gt;The Scrum Guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>
